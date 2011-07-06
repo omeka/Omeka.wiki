@@ -1,3 +1,7 @@
+==================
+External Libraries
+==================
+
 External libraries and their versions in Omeka. Before a new minor-level release, make sure to check these libraries for updates and compatibility, to make sure Omeka doesn't fall behind on security and stability updates.
 
 Keep this page up-to-date whenever you update or add a library to Omeka.
