@@ -89,4 +89,4 @@ script.aculo.us_    1.8.1
 .. _Prototype: http://www.prototypejs.org
 .. _script.aculo.us: http://script.aculo.us
 .. _Pheanstalk: http://github.com/pda/pheanstalk
-.. _HTMLPurifier http://htmlpurifier.org
+.. _HTMLPurifier: http://htmlpurifier.org
