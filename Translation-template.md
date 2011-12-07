@@ -2,7 +2,7 @@ The template for translators to use when making or updating a translation of Ome
 
 To regenerate this file and pick up the latest strings and locations, you need the GNU gettext package, specifically the `xgettext` program.
 
-```
+```bash
 rm application/languages/Omeka.pot
 cp application/languages/Omeka.base.pot application/languages/Omeka.pot
 find . -iname "*.php" -print0 -o -iname "*.phtml" -print0 | xargs -0 xgettext -L php \
