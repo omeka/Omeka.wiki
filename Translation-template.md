@@ -1,4 +1,4 @@
-The template for translators to use when making or updating a translation of Omeka is currently called `Omeka.pot`, and lives in the root of the i18n branch.
+The template for translators to use when making or updating a translation of Omeka is currently called `Omeka.pot`, and lives in the application/libraries folder.
 
 To regenerate this file and pick up the latest strings and locations, you need the GNU gettext package, specifically the `xgettext` program.
 
