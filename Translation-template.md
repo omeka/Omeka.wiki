@@ -6,5 +6,5 @@ To regenerate this file and pick up the latest strings and locations, you need t
 rm application/languages/Omeka.pot
 cp application/languages/Omeka.base.pot application/languages/Omeka.pot
 find . -iname "*.php" -print0 -o -iname "*.phtml" -print0 | xargs -0 xgettext -L php \
---from-code=utf-8 -k__ --flag=__:1:pass-php-format --omit-header -j -o Omeka.pot -F
+--from-code=utf-8 -k__ --flag=__:1:pass-php-format --omit-header -j -o application/languages/Omeka.pot -F
 ```
