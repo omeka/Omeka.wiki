@@ -7,7 +7,7 @@ External libraries and their versions in Omeka. Before a new minor-level release
 Keep this page up-to-date whenever you update or add a library to Omeka.
 
 2.0-dev
-===
+=======
 
 =================== ===============
 **PHP**
