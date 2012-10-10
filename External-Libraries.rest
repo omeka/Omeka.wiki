@@ -6,7 +6,26 @@ External libraries and their versions in Omeka. Before a new minor-level release
 
 Keep this page up-to-date whenever you update or add a library to Omeka.
 
-dev
+2.0-dev
+===
+
+=================== ===============
+**PHP**
+-----------------------------------
+`Zend Framework`_   1.12        
+getID3_             1.9.3        
+pheanstalk_         1.0.0  
+HTMLPurifier_       4.2.0
+=================== ===============        
+------------------- ---------------
+**Javascript**
+-----------------------------------
+jQuery_             1.7.1           
+`jQuery UI`_        1.8.16         
+TinyMCE_            3.4.7-jQuery
+=================== ===============
+
+1.5
 ===
 
 =================== ===============
@@ -27,15 +46,6 @@ TinyMCE_            3.4.7-jQuery
 Prototype_          1.6.0.2
 script.aculo.us_    1.8.1
 =================== ===============
-
-2.0-specific
-============
-
-=================== =============== ======
-**PHP**
-------------------------------------------
-HTMLPurifier_       4.2.0
-=================== =============== ======
 
 1.4
 ===
