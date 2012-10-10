@@ -15,7 +15,7 @@ Keep this page up-to-date whenever you update or add a library to Omeka.
 `Zend Framework`_   1.12        
 getID3_             1.9.3        
 pheanstalk_         1.0.0  
-HTMLPurifier_       4.2.0       
+HTMLPurifier_       4.4.0       
 ------------------- ---------------
 **Javascript**
 -----------------------------------
