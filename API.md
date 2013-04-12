@@ -1,6 +1,6 @@
 This documentation is a work in progress and subject to change. Assume that resources (records) must be accessible to the consumer, public or via authentication.
 
-# API URL
+# URL
 `//example.com/api[/:version]`
 
 # Requests
