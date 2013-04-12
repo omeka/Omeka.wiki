@@ -1,32 +1,45 @@
 This documentation is a work in progress and subject to change. Assume that resources (records) must be accessible to the consumer, public or via authentication.
 
 # URL
-`//example.com/api[/:version]`
+```
+yourdomain.com/api[/:version]
+```
 
-# Requests
+# GET Requests
 
 ## Generic Requests
-`GET /:record-types`
 
-> Return data about records
+Return data about records:
 
-### Params
+```
+GET /:record-types
+```
+
+### Parameters
 * page: int
 * per_page: int
 
-`GET /:record-types/:id`
+Return data about the specified record:
 
-> Return data about the specified record.
+```
+GET /:record-types/:id
+```
 
 ## Record Types
-`GET /record-types`
 
-> Return available records (must be registered) and HTTP methods for each record (`GET`, `POST`, `PUT`, `DELETE`).
+Return available records (must be registered) and HTTP methods for each record (`GET`, `POST`, `PUT`, `DELETE`):
+
+```
+GET /record-types
+```
 
 ## Collections
-`GET /collections`
 
-> Return data about collections.
+Return data about collections:
+
+```
+GET /collections
+```
 
 ### Params
 * public: bool
@@ -35,14 +48,19 @@ This documentation is a work in progress and subject to change. Assume that reso
 * modified_since: timestamp
 * owner (user): int
 
-`GET /collections/:id`
+Return data about the specified collection:
 
-> Return data about the **specified** collection.
+```
+GET /collections/:id
+```
 
 ## Items
-`GET /items`
 
-> Return data about items.
+Return data about items:
+
+```
+GET /items
+```
 
 ### Params
 * collection: int
@@ -53,12 +71,19 @@ This documentation is a work in progress and subject to change. Assume that reso
 * modified_since: timestamp
 * owner (user): int
 
-`GET /items/:id`
+Return data about the specified item:
 
-> Return data about the specified collection.
+```
+GET /items/:id
+```
 
 ## Files
-`GET /files`
+
+Return data about files:
+
+```
+GET /files
+```
 
 ### Params
 * item: int
@@ -69,27 +94,64 @@ This documentation is a work in progress and subject to change. Assume that reso
 * added_since: timestamp
 * modified_since: timestamp
 
-`GET /files/:id`
+Return data about the specified item:
+
+```
+GET /files/:id
+```
 
 ## Item Types
-`GET /item-types`
-`GET /item-types/:id`
+
+```
+GET /item-types
+```
+
+```
+GET /item-types/:id
+```
 
 ## Element Sets
-`GET /element-sets`
-`GET /element-sets/:id`
+
+```
+GET /element-sets
+```
+
+```
+GET /element-sets/:id
+```
 
 ## Elements
-`GET /elements`
-`GET /elements/:id`
+
+```
+GET /elements
+```
+
+```
+GET /elements/:id
+```
 
 ## Users
-`GET /users`
-`GET /users/:id`
+
+```
+GET /users
+```
+
+```
+GET /users/:id
+```
 
 ## Tags
-`GET /tags`
+
+```
+GET /tags
+```
 
 ## Plugins
-`GET /plugins`
-`GET /plugins/:name`
+
+```
+GET /plugins
+```
+
+```
+GET /plugins/:name
+```
