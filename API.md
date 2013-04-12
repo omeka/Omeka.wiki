@@ -5,7 +5,7 @@ This documentation is a work in progress and subject to change. Assume that reso
 yourdomain.com/api[/:version]
 ```
 
-# GET Requests
+# Requests
 
 ## Generic Requests
 
