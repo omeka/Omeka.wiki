@@ -1,6 +1,7 @@
 This documentation is a work in progress and subject to change. Assume that resources (records) must be accessible to the consumer, public or via authentication.
 
 # URL
+
 ```
 yourdomain.com/api[/:version]
 ```
@@ -16,8 +17,8 @@ GET /:record-types
 ```
 
 ### Parameters
-* page: int
-* per_page: int
+* **page**: integer
+* **per_page**: integer
 
 Return data about the specified record:
 
@@ -41,12 +42,12 @@ Return data about collections:
 GET /collections
 ```
 
-### Params
-* public: bool
-* featured: bool
-* added_since: timestamp
-* modified_since: timestamp
-* owner (user): int
+### Parameters
+* **public**: boolean
+* **featured**: boolean
+* **added_since**: string (timestamp)
+* **modified_since**: string (timestamp)
+* **owner** (user): integer
 
 Return data about the specified collection:
 
@@ -62,14 +63,14 @@ Return data about items:
 GET /items
 ```
 
-### Params
-* collection: int
-* item_type: int
-* featured: bool
-* public: bool
-* added_since: timestamp
-* modified_since: timestamp
-* owner (user): int
+### Parameters
+* **collection**: integer
+* **item_type**: integer
+* **featured**: boolean
+* **public**: boolean
+* **added_since**: string (timestamp)
+* **modified_since**: string (timestamp)
+* **owner** (user): integer
 
 Return data about the specified item:
 
@@ -85,14 +86,14 @@ Return data about files:
 GET /files
 ```
 
-### Params
-* item: int
-* order: int
-* size_greater_than: int
-* has_derivative_image: bool
-* mime_type: str
-* added_since: timestamp
-* modified_since: timestamp
+### Parameters
+* **item**: integer
+* **order**: integer
+* **size_greater_than**: integer
+* **has_derivative_image**: boolean
+* **mime_type**: string
+* **added_since**: string (timestamp)
+* **modified_since**: string (timestamp)
 
 Return data about the specified item:
 
