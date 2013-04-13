@@ -34,6 +34,29 @@ Return available records (must be registered) and HTTP methods for each record (
 GET /record-types
 ```
 
+### Response
+
+```json
+[
+  {
+    "name": "Collections",
+    "api": "collections"
+  },
+  {
+    "name": "Items",
+    "api": "items"
+  },
+  {
+    "name": "Files",
+    "api": "files"
+  },
+  {
+    "name": "ItemTypes",
+    "api": "item-types"
+  }
+]
+```
+
 ## Collections
 
 Return data about collections:
