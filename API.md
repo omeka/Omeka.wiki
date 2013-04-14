@@ -84,21 +84,6 @@ GET /collections/:id
 [
   {
     "id": 1,
-    "public": true,
-    "featured": false,
-    "added": "2013-02-13 11:24:34",
-    "modified": "2013-02-18 11:09:50", 
-    "owner_id": 1
-  }
-]
-```
-
-Adding hypermedia and child records:
-
-```json
-[
-  {
-    "id": 1,
     "collection_url": "/collections/1",
     "owner_id" 1,
     "owner_url": "/users/1",
@@ -139,23 +124,6 @@ GET /items/:id
 ```
 
 ### Response
- 
-```json
-[
-  {
-    "id": 1,
-    "item_type_id": 1,
-    "collection_id": 1,
-    "public": true,
-    "featured": false,
-    "added": "2013-02-13 11:24:34",
-    "modified": "2013-02-18 11:09:50", 
-    "owner_id": 1
-  }
-]
-```
-
-Adding hypermedia and child records:
 
 ```json
 [
@@ -210,13 +178,15 @@ GET /files/:id
 [
   {
     "id": 1,
+    "file_url": "/files/1",
     "item_id": 1,
+    "item_url": "/items/1",
     "order": null,
     "size": 1953540,
     "has_derivative_images": true,
     "authentication": "f6089bca39470e8c19410242061b1f78",
     "mime_type": "audio/mpeg",
-    "type_os": "MPEG ADTS, layer III, v1, 128 kbps, 44.1 kHz, JntStereo",
+    "type_os": "MPEG ADTS, v1, 128 kbps, 44.1 kHz, JntStereo",
     "filename": "54a21c1552feef92069d504fbaf145a8.mp3",
     "original_filename": "1ATwUDzA3SCU.128.mp3",
     "added": "2013-02-13 11:24:34",
@@ -245,18 +215,6 @@ GET /item-types/:id
 ```
 
 ### Response
-
-```json
-[
-  {
-    "id": 1,
-    "name": "Text",
-    "description": "A resource consisting primarily of words for reading."
-  }
-]
-```
-
-Adding hypermedia and child records:
 
 ```json
 [
@@ -298,19 +256,6 @@ GET /element-sets/:id
 ```
 
 ### Response
-
-```json
-[
-  {
-    "id": 1,
-    "record_type": null,
-    "name": "Dublin Core",
-    "description": "The Dublin Core metadata element set is common to all Omeka records."
-  }
-]
-```
-
-Adding hypermedia and child records:
 
 ```json
 [
