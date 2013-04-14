@@ -173,7 +173,7 @@ GET /files/:id
     "original_filename": "1ATwUDzA3SCU.128.mp3",
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
-    "stored": bool,
+    "stored": true,
     "metadata": {"mime_type":"audio\/mpeg","audio":{"dataformat":"mp3","channels":2,"sample_rate":44100,"bitrate":128000,"channelmode":"joint stereo","bitrate_mode":"cbr","codec":"LAME","encoder":"LAME3.99r","lossless":false,"encoder_options":"CBR128","compression_ratio":0.090702947845805,"streams":[{"dataformat":"mp3","channels":2,"sample_rate":44100,"bitrate":128000,"channelmode":"joint stereo","bitrate_mode":"cbr","codec":"LAME","encoder":"LAME3.99r","lossless":false,"encoder_options":"CBR128","compression_ratio":0.090702947845805}]}}
   }
 ]
