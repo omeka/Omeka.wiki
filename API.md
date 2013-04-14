@@ -276,12 +276,43 @@ GET /element-sets/:id
 
 ## Elements
 
+Return data about elements:
+
 ```
 GET /elements
 ```
 
+### Parameters
+* **element_set**: integer
+* **order**: integer
+* **name**: string
+
+Return data about the specified element:
+
 ```
 GET /elements/:id
+```
+
+### Response
+
+```json
+[
+  {
+    "id": 1,
+    "element_url": "/elements/1",
+    "element_set_id": 1,
+    "element_set_url": "/element-sets/1",
+    "order": 1,
+    "name": "Text",
+    "description": "Any textual data included in the document",
+    "comment": null,
+    "element_texts": [
+      {"id": 1, "url": "/element-texts/1"},
+      {"id": 2, "url": "/element-texts/2"},
+      {"id": 3, "url": "/element-texts/3"}
+    ]
+  }
+]
 ```
 
 ## Users
