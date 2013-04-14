@@ -40,19 +40,23 @@ GET /record-types
 [
   {
     "name": "Collections",
-    "api": "collections"
+    "api": "collections",
+    "methods": ["GET", "POST", "PUT", "DELETE"]
   },
   {
     "name": "Items",
-    "api": "items"
+    "api": "items",
+    "methods": ["GET", "POST", "PUT", "DELETE"]
   },
   {
     "name": "Files",
-    "api": "files"
+    "api": "files",
+    "methods": ["GET", "POST", "PUT", "DELETE"]
   },
   {
     "name": "ItemTypes",
-    "api": "item-types"
+    "api": "item-types",
+    "methods": ["GET", "POST", "PUT", "DELETE"]
   }
 ]
 ```
