@@ -268,7 +268,7 @@ Adding hypermedia and child records:
     "elements": [
       {"id": 1, "url": "/elements/1"},
       {"id": 2, "url": "/elements/2"},
-      {"id": 3, "url": "/elements/3"},
+      {"id": 3, "url": "/elements/3"}
     ],
     "items": [
       {"id": 1, "url": "/items/1"},
