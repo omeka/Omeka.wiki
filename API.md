@@ -235,6 +235,9 @@ Return data about item types:
 GET /item-types
 ```
 
+### Parameters
+* **name**: string
+
 Return data about the specified item type:
 
 ```
@@ -259,9 +262,14 @@ Adding hypermedia and child records:
 [
   {
     "id": 1,
-    "item_type_url": "/item-types/1"
+    "item_type_url": "/item-types/1",
     "name": "Text",
     "description": "A resource consisting primarily of words for reading.",
+    "elements": [
+      {"id": 1, "url": "/elements/1"},
+      {"id": 2, "url": "/elements/2"},
+      {"id": 3, "url": "/elements/3"},
+    ],
     "items": [
       {"id": 1, "url": "/items/1"},
       {"id": 2, "url": "/items/2"},
@@ -273,12 +281,52 @@ Adding hypermedia and child records:
 
 ## Element Sets
 
+Return data about element sets:
+
 ```
 GET /element-sets
 ```
 
+### Parameters
+* **name**: string
+* **record_type**: string
+
+Return data about the specified element set:
+
 ```
 GET /element-sets/:id
+```
+
+### Response
+
+```json
+[
+  {
+    "id": 1,
+    "record_type": null,
+    "name": "Dublin Core",
+    "description": "The Dublin Core metadata element set is common to all Omeka records."
+  }
+]
+```
+
+Adding hypermedia and child records:
+
+```json
+[
+  {
+    "id": 1,
+    "element_set_url": "/element-sets/1",
+    "record_type": null,
+    "name": "Dublin Core",
+    "description": "The Dublin Core metadata element set is common to all Omeka records.",
+    "elements": [
+      {"id": 1, "url": "/elements/1"},
+      {"id": 2, "url": "/elements/2"},
+      {"id": 3, "url": "/elements/3"}
+    ]
+  }
+]
 ```
 
 ## Elements
