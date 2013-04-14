@@ -83,7 +83,7 @@ GET /collections/:id
 ```json
 [
   {
-    "id": "1",
+    "id": 1,
     "public": true,
     "featured": false,
     "added": "2013-02-13 11:24:34",
@@ -114,6 +114,23 @@ Return data about the specified item:
 
 ```
 GET /items/:id
+```
+
+### Response
+ 
+```json
+[
+  {
+    "id": 1,
+    "item_type_id": 1,
+    "collection_id": 1,
+    "public": true,
+    "featured": false,
+    "added": "2013-02-13 11:24:34",
+    "modified": "2013-02-18 11:09:50", 
+    "owner_id": 1
+  }
+]
 ```
 
 ## Files
