@@ -78,6 +78,21 @@ Return data about the specified collection:
 GET /collections/:id
 ```
 
+### Response
+
+```json
+[
+  {
+    "id": "1",
+    "public": true,
+    "featured": false,
+    "added": "2013-02-13 11:24:34",
+    "modified": "2013-02-18 11:09:50", 
+    "owner_id": 1
+  }
+]
+```
+
 ## Items
 
 Return data about items:
