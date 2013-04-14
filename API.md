@@ -229,12 +229,46 @@ GET /files/:id
 
 ## Item Types
 
+Return data about item types:
+
 ```
 GET /item-types
 ```
 
+Return data about the specified item type:
+
 ```
 GET /item-types/:id
+```
+
+### Response
+
+```json
+[
+  {
+    "id": 1,
+    "name": "Text",
+    "description": "A resource consisting primarily of words for reading."
+  }
+]
+```
+
+Adding hypermedia and child records:
+
+```json
+[
+  {
+    "id": 1,
+    "item_type_url": "/item-types/1"
+    "name": "Text",
+    "description": "A resource consisting primarily of words for reading.",
+    "items": [
+      {"id": 1, "url": "/items/1"},
+      {"id": 2, "url": "/items/2"},
+      {"id": 3, "url": "/items/3"}
+    ]
+  }
+]
 ```
 
 ## Element Sets
