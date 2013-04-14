@@ -93,6 +93,28 @@ GET /collections/:id
 ]
 ```
 
+Adding hypermedia and child records:
+
+```json
+[
+  {
+    "id": 1,
+    "collection_url": "/collections/1",
+    "owner_id" 1,
+    "owner_url": "/users/1",
+    "public": true,
+    "featured": false,
+    "added": "2013-02-13 11:24:34",
+    "modified": "2013-02-18 11:09:50", 
+    "items": [
+      {"id": 1, "url": "/items/1"},
+      {"id": 2, "url": "/items/2"},
+      {"id": 3, "url": "/items/3"}      
+    ]
+  }
+]
+```
+
 ## Items
 
 Return data about items:
@@ -129,6 +151,32 @@ GET /items/:id
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
     "owner_id": 1
+  }
+]
+```
+
+Adding hypermedia and child records:
+
+```json
+[
+  {
+    "id": 1,
+    "item_url": "/items/1",
+    "item_type_id": 1,
+    "item_type_url": "/item-types/1",
+    "collection_id": 1,
+    "collection_url": "/collections/1",
+    "owner_id": 1,
+    "owner_url": "/users/1",
+    "public": true,
+    "featured": false,
+    "added": "2013-02-13 11:24:34",
+    "modified": "2013-02-18 11:09:50",
+    "files": [
+      {"id": 1, "url": "/files/1"},
+      {"id": 2, "url": "/files/2"},
+      {"id": 3, "url": "/files/3"}
+    ]
   }
 ]
 ```
@@ -174,7 +222,7 @@ GET /files/:id
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
     "stored": true,
-    "metadata": {"mime_type":"audio\/mpeg","audio":{"dataformat":"mp3","channels":2,"sample_rate":44100,"bitrate":128000,"channelmode":"joint stereo","bitrate_mode":"cbr","codec":"LAME","encoder":"LAME3.99r","lossless":false,"encoder_options":"CBR128","compression_ratio":0.090702947845805,"streams":[{"dataformat":"mp3","channels":2,"sample_rate":44100,"bitrate":128000,"channelmode":"joint stereo","bitrate_mode":"cbr","codec":"LAME","encoder":"LAME3.99r","lossless":false,"encoder_options":"CBR128","compression_ratio":0.090702947845805}]}}
+    "metadata": {}
   }
 ]
 ```
