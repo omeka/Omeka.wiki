@@ -156,6 +156,29 @@ Return data about the specified item:
 GET /files/:id
 ```
 
+### Response
+ 
+```json
+[
+  {
+    "id": 1,
+    "item_id": 1,
+    "order": null,
+    "size": 1953540,
+    "has_derivative_images": true,
+    "authentication": "f6089bca39470e8c19410242061b1f78",
+    "mime_type": "audio/mpeg",
+    "type_os": "MPEG ADTS, layer III, v1, 128 kbps, 44.1 kHz, JntStereo",
+    "filename": "54a21c1552feef92069d504fbaf145a8.mp3",
+    "original_filename": "1ATwUDzA3SCU.128.mp3",
+    "added": "2013-02-13 11:24:34",
+    "modified": "2013-02-18 11:09:50", 
+    "stored": bool,
+    "metadata": {"mime_type":"audio\/mpeg","audio":{"dataformat":"mp3","channels":2,"sample_rate":44100,"bitrate":128000,"channelmode":"joint stereo","bitrate_mode":"cbr","codec":"LAME","encoder":"LAME3.99r","lossless":false,"encoder_options":"CBR128","compression_ratio":0.090702947845805,"streams":[{"dataformat":"mp3","channels":2,"sample_rate":44100,"bitrate":128000,"channelmode":"joint stereo","bitrate_mode":"cbr","codec":"LAME","encoder":"LAME3.99r","lossless":false,"encoder_options":"CBR128","compression_ratio":0.090702947845805}]}}
+  }
+]
+```
+
 ## Item Types
 
 ```
