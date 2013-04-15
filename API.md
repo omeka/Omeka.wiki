@@ -139,18 +139,6 @@ GET /items/:id
 ]
 ```
 
-Return element texts of the specified item:
-
-```
-GET /items/:id/element_texts
-```
-
-### Params
-* **element_set**: integer
-* **element_set_name**: string
-* **element**: integer
-* **element_name**: string (requires **element_set** or **element_set_name**)
-
 ## Files
 
 Return data about files:
