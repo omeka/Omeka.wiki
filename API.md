@@ -315,6 +315,15 @@ GET /elements/:id
         "element_url": "/elements/1",
         "html": false,
         "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "record_id": 2,
+        "record_type": "Item",
+        "record_url": "/items/2",
+        "element_id": 1,
+        "element_url": "/elements/1",
+        "html": false,
+        "text": "Nunc ante ante, mollis at euismod nec, hendrerit vitae turpis."
       }
     ]
   }
