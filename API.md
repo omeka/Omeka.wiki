@@ -225,16 +225,8 @@ GET /item-types/:id
     "item_type_url": "/item-types/1",
     "name": "Text",
     "description": "A resource consisting primarily of words for reading.",
-    "elements": [
-      {"id": 1, "url": "/elements/1"},
-      {"id": 2, "url": "/elements/2"},
-      {"id": 3, "url": "/elements/3"}
-    ],
-    "items": [
-      {"id": 1, "url": "/items/1"},
-      {"id": 2, "url": "/items/2"},
-      {"id": 3, "url": "/items/3"}
-    ]
+    "elements": {"count": 10, "url": "/elements?item_type=1"},
+    "items": {"count": 100, "url": "/items?item_type=1"}
   }
 ]
 ```
