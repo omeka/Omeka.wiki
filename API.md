@@ -294,11 +294,18 @@ GET /elements/:id
 ]
 ```
 
-Return element texts of the specified element:
+## Element Sets
+
+Return data about element texts:
 
 ```
-GET /elements/:id/element_texts
+GET /element_texts
 ```
+
+### Parameters
+
+* **record_type**: string
+* **record_id**: integer
 
 ### Response
 
