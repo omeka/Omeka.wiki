@@ -133,7 +133,7 @@ GET /items/:id
     "featured": false,
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50",
-    "files": {"count": 100, "url": "/files?record_type=item&record_id=1"},
+    "files": {"count": 100, "url": "/files?item=1"},
     "element_texts": {"count": 100, "url": "/element_texts?record_type=item&record_id=1"}
   }
 ]
