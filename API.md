@@ -90,6 +90,7 @@ GET /collections/:id
     "featured": false,
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
+    "element_texts": {"count": 100, "url": "/collections/:id/element-texts"},
     "items": [
       {"id": 1, "url": "/items/1"},
       {"id": 2, "url": "/items/2"},
