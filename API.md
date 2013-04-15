@@ -290,7 +290,7 @@ GET /elements/:id
 ]
 ```
 
-## Element Sets
+## Element Texts
 
 Return data about element texts:
 
@@ -308,28 +308,16 @@ GET /element_texts
 ```json
 [
   {
-    "record_id": 1,
-    "record_type": "Item",
-    "record_url": "/items/1",
-    "element_set_id": 1,
-    "element_set_name": "Dublin Core",
-    "element_set_url": "/element_sets/1",
-    "element_id": 1,
-    "element_name": "Title",
-    "element_url": "/elements/1",
+    "record": {"id": 1, "type": "item", "url": "/items/1"},
+    "element_set": {"id": 1, "name": "Dublin Core", "url": "/element_sets/1"},
+    "element": {"id": 1, "name": "Title", "url": "/elements/1"},
     "html": false,
     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
-    "record_id": 2,
-    "record_type": "Item",
-    "record_url": "/items/2",
-    "element_set_id": 1,
-    "element_set_name": "Dublin Core",
-    "element_set_url": "/element_sets/1",
-    "element_id": 1,
-    "element_name": "Title",
-    "element_url": "/elements/1",
+    "record": {"id": 2, "type": "item", "url": "/items/2"},
+    "element_set": {"id": 1, "name": "Dublin Core", "url": "/element_sets/1"},
+    "element": {"id": 2, "name": "Description", "url": "/elements/2"},
     "html": false,
     "text": "Nunc ante ante, mollis at euismod nec, hendrerit vitae turpis."
   }
