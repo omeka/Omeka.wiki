@@ -90,12 +90,8 @@ GET /collections/:id
     "featured": false,
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
-    "element_texts": {"count": 100, "url": "/collections/:id/element-texts"},
-    "items": [
-      {"id": 1, "url": "/items/1"},
-      {"id": 2, "url": "/items/2"},
-      {"id": 3, "url": "/items/3"}      
-    ]
+    "items": {"count": 100, "url": "/items?collection=1"},
+    "element_texts": {"count": 100, "url": "/element-texts?collection=1"}
   }
 ]
 ```
@@ -149,11 +145,8 @@ GET /items/:id
     "featured": false,
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50",
-    "files": [
-      {"id": 1, "url": "/files/1"},
-      {"id": 2, "url": "/files/2"},
-      {"id": 3, "url": "/files/3"}
-    ]
+    "files": {"count": 100, "url": "/files?item=1"},
+    "element_texts": {"count": 100, "url": "/element-texts?item=1"}
   }
 ]
 ```
@@ -199,9 +192,8 @@ GET /files/:id
 [
   {
     "id": 1,
-    "file_url": "/files/1",
-    "item_id": 1,
-    "item_url": "/items/1",
+    "url": "/files/1",
+    "item": {"id": 1, "url": "/items/1"},
     "order": null,
     "size": 1953540,
     "has_derivative_images": true,
@@ -213,7 +205,8 @@ GET /files/:id
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
     "stored": true,
-    "metadata": {}
+    "metadata": {},
+    "element_texts": {"count": 100, "url": "/element-texts?file=1"}
   }
 ]
 ```
