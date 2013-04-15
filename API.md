@@ -247,11 +247,7 @@ GET /element_sets/:id
     "record_type": null,
     "name": "Dublin Core",
     "description": "The Dublin Core metadata element set is common to all Omeka records.",
-    "elements": [
-      {"id": 1, "url": "/elements/1"},
-      {"id": 2, "url": "/elements/2"},
-      {"id": 3, "url": "/elements/3"}
-    ]
+    "elements": {"count": 100, "url": "/elements?element_set=1"}
   }
 ]
 ```
