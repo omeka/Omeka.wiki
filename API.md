@@ -13,7 +13,7 @@ yourdomain.com/api[/:version]
 Return data about records:
 
 ```
-GET /:record-types
+GET /:record_types
 ```
 
 ### Parameters
@@ -23,7 +23,7 @@ GET /:record-types
 Return data about the specified record:
 
 ```
-GET /:record-types/:id
+GET /:record_types/:id
 ```
 
 ## Record Types
@@ -31,7 +31,7 @@ GET /:record-types/:id
 Return available records (must be registered) and HTTP methods for each record (`GET`, `POST`, `PUT`, `DELETE`):
 
 ```
-GET /record-types
+GET /record_types
 ```
 
 ### Response
@@ -51,7 +51,7 @@ GET /record-types
     "methods": ["GET", "POST", "PUT", "DELETE"]
   },
   {
-    "name": "item-types",
+    "name": "item_types",
     "methods": ["GET", "POST", "PUT", "DELETE"]
   }
 ]
@@ -91,7 +91,7 @@ GET /collections/:id
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50", 
     "items": {"count": 100, "url": "/items?collection=1"},
-    "element_texts": {"count": 100, "url": "/element-texts?collection=1"}
+    "element_texts": {"count": 100, "url": "/element_texts?record_type=collection&record_id=1"}
   }
 ]
 ```
@@ -126,15 +126,15 @@ GET /items/:id
   {
     "id": 1,
     "url": "/items/1",
-    "item_type": {"id": 1, "url": "/item-types/1", "name": "Text"},
+    "item_type": {"id": 1, "url": "/item_types/1", "name": "Text"},
     "collection": {"id": 1, "url": "/collections/1"},
     "owner": {"id": 1, "url": "/users/1"},
     "public": true,
     "featured": false,
     "added": "2013-02-13 11:24:34",
     "modified": "2013-02-18 11:09:50",
-    "files": {"count": 100, "url": "/files?item=1"},
-    "element_texts": {"count": 100, "url": "/element-texts?item=1"}
+    "files": {"count": 100, "url": "/files?record_type=item&record_id=1"},
+    "element_texts": {"count": 100, "url": "/element_texts?record_type=item&record_id=1"}
   }
 ]
 ```
@@ -142,7 +142,7 @@ GET /items/:id
 Return element texts of the specified item:
 
 ```
-GET /items/:id/element-texts
+GET /items/:id/element_texts
 ```
 
 ### Params
@@ -194,7 +194,7 @@ GET /files/:id
     "modified": "2013-02-18 11:09:50", 
     "stored": true,
     "metadata": {},
-    "element_texts": {"count": 100, "url": "/element-texts?file=1"}
+    "element_texts": {"count": 100, "url": "/element_texts?record_type=file&record_id=1"}
   }
 ]
 ```
@@ -204,7 +204,7 @@ GET /files/:id
 Return data about item types:
 
 ```
-GET /item-types
+GET /item_types
 ```
 
 ### Parameters
@@ -213,7 +213,7 @@ GET /item-types
 Return data about the specified item type:
 
 ```
-GET /item-types/:id
+GET /item_types/:id
 ```
 
 ### Response
@@ -222,7 +222,7 @@ GET /item-types/:id
 [
   {
     "id": 1,
-    "item_type_url": "/item-types/1",
+    "item_type_url": "/item_types/1",
     "name": "Text",
     "description": "A resource consisting primarily of words for reading.",
     "elements": {"count": 10, "url": "/elements?item_type=1"},
@@ -236,7 +236,7 @@ GET /item-types/:id
 Return data about element sets:
 
 ```
-GET /element-sets
+GET /element_sets
 ```
 
 ### Parameters
@@ -246,7 +246,7 @@ GET /element-sets
 Return data about the specified element set:
 
 ```
-GET /element-sets/:id
+GET /element_sets/:id
 ```
 
 ### Response
@@ -255,7 +255,7 @@ GET /element-sets/:id
 [
   {
     "id": 1,
-    "element_set_url": "/element-sets/1",
+    "element_set_url": "/element_sets/1",
     "record_type": null,
     "name": "Dublin Core",
     "description": "The Dublin Core metadata element set is common to all Omeka records.",
@@ -295,13 +295,13 @@ GET /elements/:id
     "id": 1,
     "element_url": "/elements/1",
     "element_set_id": 1,
-    "element_set_url": "/element-sets/1",
+    "element_set_url": "/element_sets/1",
     "order": 1,
     "name": "Text",
     "description": "Any textual data included in the document",
     "comment": null,
     "element_texts_count": 100,
-    "element_texts_url": "/elements/1/element-texts"
+    "element_texts_url": "/elements/1/element_texts"
   }
 ]
 ```
@@ -309,7 +309,7 @@ GET /elements/:id
 Return element texts of the specified element:
 
 ```
-GET /elements/:id/element-texts
+GET /elements/:id/element_texts
 ```
 
 ### Response
@@ -322,7 +322,7 @@ GET /elements/:id/element-texts
     "record_url": "/items/1",
     "element_set_id": 1,
     "element_set_name": "Dublin Core",
-    "element_set_url": "/element-sets/1",
+    "element_set_url": "/element_sets/1",
     "element_id": 1,
     "element_name": "Title",
     "element_url": "/elements/1",
@@ -335,7 +335,7 @@ GET /elements/:id/element-texts
     "record_url": "/items/2",
     "element_set_id": 1,
     "element_set_name": "Dublin Core",
-    "element_set_url": "/element-sets/1",
+    "element_set_url": "/element_sets/1",
     "element_id": 1,
     "element_name": "Title",
     "element_url": "/elements/1",
