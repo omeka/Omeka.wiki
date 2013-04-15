@@ -307,9 +307,15 @@ GET /elements/:id
     "description": "Any textual data included in the document",
     "comment": null,
     "element_texts": [
-      {"id": 1, "url": "/element-texts/1"},
-      {"id": 2, "url": "/element-texts/2"},
-      {"id": 3, "url": "/element-texts/3"}
+      {
+        "record_id": 1,
+        "record_type": "Item",
+        "record_url": "/items/1",
+        "element_id": 1,
+        "element_url": "/elements/1",
+        "html": false,
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      }
     ]
   }
 ]
