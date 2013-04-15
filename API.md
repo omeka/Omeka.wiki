@@ -84,9 +84,8 @@ GET /collections/:id
 [
   {
     "id": 1,
-    "collection_url": "/collections/1",
-    "owner_id" 1,
-    "owner_url": "/users/1",
+    "url": "/collections/1",
+    "owner": {"id": 1, "url": "/users/1"},
     "public": true,
     "featured": false,
     "added": "2013-02-13 11:24:34",
@@ -141,13 +140,10 @@ GET /items/:id
 [
   {
     "id": 1,
-    "item_url": "/items/1",
-    "item_type_id": 1,
-    "item_type_url": "/item-types/1",
-    "collection_id": 1,
-    "collection_url": "/collections/1",
-    "owner_id": 1,
-    "owner_url": "/users/1",
+    "url": "/items/1",
+    "item_type": {"id": 1, "url": "/item-types/1", "name": "Text"},
+    "collection": {"id": 1, "url": "/collections/1"},
+    "owner": {"id": 1, "url": "/users/1"},
     "public": true,
     "featured": false,
     "added": "2013-02-13 11:24:34",
