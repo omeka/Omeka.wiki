@@ -327,8 +327,10 @@ GET /elements/:id/element-texts
     "record_type": "Item",
     "record_url": "/items/1",
     "element_set_id": 1,
+    "element_set_name": "Dublin Core",
     "element_set_url": "/element-sets/1",
     "element_id": 1,
+    "element_name": "Title",
     "element_url": "/elements/1",
     "html": false,
     "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
@@ -338,8 +340,10 @@ GET /elements/:id/element-texts
     "record_type": "Item",
     "record_url": "/items/2",
     "element_set_id": 1,
+    "element_set_name": "Dublin Core",
     "element_set_url": "/element-sets/1",
     "element_id": 1,
+    "element_name": "Title",
     "element_url": "/elements/1",
     "html": false,
     "text": "Nunc ante ante, mollis at euismod nec, hendrerit vitae turpis."
