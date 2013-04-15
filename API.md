@@ -306,26 +306,39 @@ GET /elements/:id
     "name": "Text",
     "description": "Any textual data included in the document",
     "comment": null,
-    "element_texts": [
-      {
-        "record_id": 1,
-        "record_type": "Item",
-        "record_url": "/items/1",
-        "element_id": 1,
-        "element_url": "/elements/1",
-        "html": false,
-        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-      },
-      {
-        "record_id": 2,
-        "record_type": "Item",
-        "record_url": "/items/2",
-        "element_id": 1,
-        "element_url": "/elements/1",
-        "html": false,
-        "text": "Nunc ante ante, mollis at euismod nec, hendrerit vitae turpis."
-      }
-    ]
+    "element_texts_count": 100,
+    "element_texts_url": "/elements/1/element-texts"
+  }
+]
+```
+
+Return element texts of the specified element:
+
+```
+GET /elements/:id/element-texts
+```
+
+### Response
+
+```json
+[
+  {
+    "record_id": 1,
+    "record_type": "Item",
+    "record_url": "/items/1",
+    "element_id": 1,
+    "element_url": "/elements/1",
+    "html": false,
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    "record_id": 2,
+    "record_type": "Item",
+    "record_url": "/items/2",
+    "element_id": 1,
+    "element_url": "/elements/1",
+    "html": false,
+    "text": "Nunc ante ante, mollis at euismod nec, hendrerit vitae turpis."
   }
 ]
 ```
