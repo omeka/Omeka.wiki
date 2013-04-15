@@ -210,7 +210,7 @@ GET /item_types/:id
 [
   {
     "id": 1,
-    "item_type_url": "/item_types/1",
+    "url": "/item_types/1",
     "name": "Text",
     "description": "A resource consisting primarily of words for reading.",
     "elements": {"count": 10, "url": "/elements?item_type=1"},
@@ -243,7 +243,7 @@ GET /element_sets/:id
 [
   {
     "id": 1,
-    "element_set_url": "/element_sets/1",
+    "url": "/element_sets/1",
     "record_type": null,
     "name": "Dublin Core",
     "description": "The Dublin Core metadata element set is common to all Omeka records.",
@@ -277,15 +277,13 @@ GET /elements/:id
 [
   {
     "id": 1,
-    "element_url": "/elements/1",
-    "element_set_id": 1,
-    "element_set_url": "/element_sets/1",
+    "url": "/elements/1",
+    "element_set": {"id": 1, "url": "/element_sets/1"},
     "order": 1,
     "name": "Text",
     "description": "Any textual data included in the document",
     "comment": null,
-    "element_texts_count": 100,
-    "element_texts_url": "/elements/1/element_texts"
+    "element_texts": {"count": 100, "url": "/element_texts?element=1"}
   }
 ]
 ```
@@ -302,6 +300,7 @@ GET /element_texts
 
 * **record_type**: string
 * **record_id**: integer
+* **element**: integer
 
 ### Response
 
