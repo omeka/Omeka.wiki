@@ -10,7 +10,7 @@ yourdomain.com/api[/:version]
 
 ## Generic Requests
 
-Return data about records:
+Return data about resources (most often records):
 
 ```
 GET /:resources
@@ -20,7 +20,7 @@ GET /:resources
 * **page**: integer
 * **per_page**: integer
 
-Return data about the specified record:
+Return data about the specified resource (most often a specific record):
 
 ```
 GET /:resources/:id
@@ -28,7 +28,7 @@ GET /:resources/:id
 
 ## Resources
 
-Return available API resources (must be registered) and HTTP methods for each (`GET`, `POST`, `PUT`, `DELETE`):
+Return available API resources (must be registered) and information about them:
 
 ```
 GET /resources
@@ -37,24 +37,23 @@ GET /resources
 ### Response
 
 ```json
-[
-  {
-    "name": "collections",
-    "methods": ["GET", "POST", "PUT", "DELETE"]
+{
+  "resources": {
+    "controller": "resources",
+    "record": null,
+    "actions": ["index", "get"]
   },
-  {
-    "name": "items",
-    "methods": ["GET", "POST", "PUT", "DELETE"]
+  "collections": {
+    "controller": "api",
+    "record": "Collection",
+    "actions": ["index", "get", "post", "put", "delete"]
   },
-  {
-    "name": "files",
-    "methods": ["GET", "POST", "PUT", "DELETE"]
-  },
-  {
-    "name": "item_types",
-    "methods": ["GET", "POST", "PUT", "DELETE"]
+  "items": {
+    "controller": "api",
+    "record": "Item",
+    "actions": ["index", "get", "post", "put", "delete"]
   }
-]
+}
 ```
 
 ## Collections
