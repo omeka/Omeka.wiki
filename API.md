@@ -13,7 +13,7 @@ yourdomain.com/api[/:version]
 Return data about records:
 
 ```
-GET /:record_types
+GET /:resources
 ```
 
 ### Parameters
@@ -23,15 +23,15 @@ GET /:record_types
 Return data about the specified record:
 
 ```
-GET /:record_types/:id
+GET /:resources/:id
 ```
 
-## Record Types
+## Resources
 
-Return available records (must be registered) and HTTP methods for each record (`GET`, `POST`, `PUT`, `DELETE`):
+Return available API resources (must be registered) and HTTP methods for each (`GET`, `POST`, `PUT`, `DELETE`):
 
 ```
-GET /record_types
+GET /resources
 ```
 
 ### Response
