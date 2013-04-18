@@ -1,21 +1,5 @@
 > This documentation is a work in progress and subject to change.
 
-* URL
-* Authentication
-* Requests
-  * Generic Requests
-  * Resources
-  * Collections
-  * Items
-  * Files
-  * Item Types
-  * Element Sets
-  * Elements
-  * Element Texts
-  * Users
-  * Tags
-  * Plugins
-
 # URL
 
 ```
