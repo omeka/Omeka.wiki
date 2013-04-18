@@ -1,10 +1,30 @@
-This documentation is a work in progress and subject to change. Assume that resources (records) must be accessible to the consumer, public or via authentication.
+> This documentation is a work in progress and subject to change.
+
+* [URL](#url)
+* Authentication
+* Requests
+  * Generic Requests
+  * Resources
+  * Collections
+  * Items
+  * Files
+  * Item Types
+  * Element Sets
+  * Elements
+  * Element Texts
+  * Users
+  * Tags
+  * Plugins
 
 # URL
 
 ```
 yourdomain.com/api[/:version]
 ```
+
+# Authentication
+
+Resources must be accessible to the consumer, public or via API key authentication.
 
 # Requests
 
