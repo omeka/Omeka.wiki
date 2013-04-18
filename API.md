@@ -1,6 +1,6 @@
 > This documentation is a work in progress and subject to change.
 
-* [URL](#url)
+* URL
 * Authentication
 * Requests
   * Generic Requests
