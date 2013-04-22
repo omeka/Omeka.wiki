@@ -91,8 +91,8 @@ GET /collections/:id
     "owner": {"id": 1, "url": "/users/1"},
     "public": true,
     "featured": false,
-    "added": "2013-02-13 11:24:34",
-    "modified": "2013-02-18 11:09:50", 
+    "added": "2013-03-27T08:17:37+00:00",
+    "modified": "2013-04-21T15:05:07+00:00", 
     "items": {"count": 100, "url": "/items?collection=1"},
     "element_texts": {"count": 100, "url": "/element_texts?record_type=collection&record_id=1"}
   }
@@ -134,8 +134,8 @@ GET /items/:id
     "owner": {"id": 1, "url": "/users/1"},
     "public": true,
     "featured": false,
-    "added": "2013-02-13 11:24:34",
-    "modified": "2013-02-18 11:09:50",
+    "added": "2013-03-27T08:17:37+00:00",
+    "modified": "2013-04-21T15:05:07+00:00", 
     "files": {"count": 100, "url": "/files?item=1"},
     "element_texts": {"count": 100, "url": "/element_texts?record_type=item&record_id=1"}
   }
@@ -181,8 +181,8 @@ GET /files/:id
     "type_os": "MPEG ADTS, v1, 128 kbps, 44.1 kHz, JntStereo",
     "filename": "54a21c1552feef92069d504fbaf145a8.mp3",
     "original_filename": "1ATwUDzA3SCU.128.mp3",
-    "added": "2013-02-13 11:24:34",
-    "modified": "2013-02-18 11:09:50", 
+    "added": "2013-03-27T08:17:37+00:00",
+    "modified": "2013-04-21T15:05:07+00:00", 
     "stored": true,
     "metadata": {},
     "element_texts": {"count": 100, "url": "/element_texts?record_type=file&record_id=1"}
