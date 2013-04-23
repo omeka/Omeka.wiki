@@ -9,27 +9,32 @@ Super users may configure the API using the Settings > API form.
 
 # Extending the API
 
-You can extend the API to include custom resources. Use the "api_resources" filter to add resources, following this format:
+You can extend the API to include custom resources. In your plugin, use the **api_resources** filter to add resources, following this format:
 
 ```php
-// For the path: /api/your_resources/:id
-'your_resources' => array(
-    // Controller associated with your resource.
-    'controller' => 'your-resource-controller',
-    // Type of record associated with your resource.
-    'record_type' => 'YourResourceRecord',
-    // List of actions available for your resource.
-    'actions' => array(
-        'index',  // GET request without ID
-        'get',    // GET request with ID
-        'post',   // POST request
-        'put',    // PUT request (ID is required)
-        'delete', // DELETE request (ID is required)
-    ), 
-)
+<?php
+public function filterApiResources($apiResources)
+{
+    // For the path: /api/your_resources/:id
+    $apiResources['your_resources'] = array(
+        // Controller associated with your resource.
+        'controller' => 'your-resource-controller',
+        // Type of record associated with your resource.
+        'record_type' => 'YourResourceRecord',
+        // List of actions available for your resource.
+        'actions' => array(
+            'index',  // GET request without ID
+            'get',    // GET request with ID
+            'post',   // POST request
+            'put',    // PUT request (ID is required)
+            'delete', // DELETE request (ID is required)
+        ), 
+    );
+    return $apiResources;
+}
 ```
 
-If not given, "controller" falls back to the default controller (api). Resources using the default controller MUST include a "record_type". Remove "actions" that are not wanted or not implemented.
+If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Remove **actions** that are not wanted or not implemented.
 
 # URL
 
