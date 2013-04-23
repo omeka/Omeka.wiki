@@ -1,5 +1,12 @@
 > This documentation is a work in progress and subject to change.
 
+# Configuration
+
+Super users may configure the API using the Settings > API form.
+
+* Enable/disable the API (default: enabled)
+* Adjust the amount of results per page (default: 50)
+
 # URL
 
 ```
