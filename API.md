@@ -109,8 +109,8 @@ GET /collections
 ### Parameters
 * **public**: boolean
 * **featured**: boolean
-* **added_since**: string (timestamp)
-* **modified_since**: string (timestamp)
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
 * **owner** (user): integer
 
 Return data about the specified collection:
@@ -150,8 +150,8 @@ GET /items
 * **item_type**: integer
 * **featured**: boolean
 * **public**: boolean
-* **added_since**: string (timestamp)
-* **modified_since**: string (timestamp)
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
 * **owner** (user): integer
 
 Return data about the specified item:
@@ -194,8 +194,8 @@ GET /files
 * **size_greater_than**: integer
 * **has_derivative_image**: boolean
 * **mime_type**: string
-* **added_since**: string (timestamp)
-* **modified_since**: string (timestamp)
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
 
 Return data about the specified item:
 
