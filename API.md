@@ -9,7 +9,7 @@ Super users may configure the API using the Settings > API form.
 
 # Extending the API
 
-You can extend the API to include custom resources. In your plugin, use the **api_resources** filter to add resources, following this format:
+You can extend the API to include custom resources. In your plugin, register your resource using the **api_resources** filter, following this format:
 
 ```php
 <?php
@@ -34,7 +34,7 @@ public function filterApiResources($apiResources)
 }
 ```
 
-If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Remove **actions** that are not wanted or not implemented.
+If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented.
 
 # URL
 
