@@ -60,7 +60,6 @@ GET /:resources
 
 ### Parameters
 * **page**: integer
-* **per_page**: integer
 
 Return data about the specified resource (most often a specific record):
 
