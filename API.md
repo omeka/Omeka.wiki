@@ -36,7 +36,7 @@ public function filterApiResources($apiResources)
 }
 ```
 
-If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented. For index actions all GET parameters must be registered with **index_params** whitelist.
+If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
 
 # URL
 
