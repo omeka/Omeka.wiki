@@ -9,6 +9,8 @@ Super users may configure the API using the Settings > API form.
 
 # Extending the API
 
+## Register Your Resource
+
 You can extend the API to include custom resources. In your plugin, register your resource using the **api_resources** filter, following this format:
 
 ```php
@@ -37,6 +39,33 @@ public function filterApiResources($apiResources)
 ```
 
 If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
+
+## Extend Existing Resources
+
+You can extend the representations of existing resources by using the **api_extend_*** filter, where * is the resource you want to extend.
+
+```php
+<?php
+public function filterApiExtendItems($extend, $args)
+{
+    $item = $args['record'];
+    
+    // For one resource:
+    $resourceId = $this->_db->getTable('YourResource')->findByItemId($item->id);
+    $extend['your_resources'] = array(
+        'id' => 1,
+        'url' => 'your_resources/' . $resourceId->id,
+    );
+    
+    // Or, for multiple resources:
+    $extend['your_resources'] = array(
+        'count' => 10,
+        'url' => 'your_resources?item=' . $item->id,
+    );
+    
+    return $extend;
+}
+```
 
 # URL
 
