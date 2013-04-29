@@ -19,6 +19,8 @@ public function filterApiResources($apiResources)
 {
     // For the path: /api/your_resources/:id
     $apiResources['your_resources'] = array(
+        // Module associated with your resource.
+        'module' => 'your-plugin-name', 
         // Controller associated with your resource.
         'controller' => 'your-resource-controller',
         // Type of record associated with your resource.
@@ -38,7 +40,7 @@ public function filterApiResources($apiResources)
 }
 ```
 
-If not given, **controller** falls back to the default controller (api). Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
+If not given, **module** and **controller** fall back to their defaults, "default" and "api". Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
 
 ## Extend Existing Resources
 
