@@ -11,7 +11,7 @@ Super users can configure the API using the Settings > API form.
 
 ## API Keys
 
-All users with log in credentials can create and rescind API keys using their Edit User form. API keys are tied to and have all the permissions of the user that created them. Treat keys as you would your password. Omeka provides the client's IP address and the time it was last accessed.
+All users with log in credentials can create and rescind API keys using their Edit User form. API keys are tied to and have all the permissions of an individual user. Super users can create keys for other users. Treat keys as you would your password. Omeka provides the client's IP address and the time it was last accessed.
 
 # Extending the API
 
