@@ -2,7 +2,7 @@
 
 # Configuration
 
-## Global API
+## Global
 
 Super users can configure the API using the Settings > API form.
 
