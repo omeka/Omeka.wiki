@@ -120,6 +120,7 @@ GET /resources
 ```json
 {
   "resources": {
+    "module": "default",
     "controller": "resources",
     "record": null,
     "actions": ["index", "get"]
