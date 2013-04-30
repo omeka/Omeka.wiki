@@ -120,20 +120,14 @@ GET /resources
 ```json
 {
   "resources": {
-    "module": "default",
     "controller": "resources",
-    "record": null,
     "actions": ["index", "get"]
   },
-  "collections": {
-    "controller": "api",
-    "record": "Collection",
-    "actions": ["index", "get", "post", "put", "delete"]
-  },
   "items": {
-    "controller": "api",
-    "record": "Item",
-    "actions": ["index", "get", "post", "put", "delete"]
+    "record_type": "Item",
+    "actions": ["index", "get", "post", "put", "delete"],
+    "index_params": ["collection", "item_type", "featured", 
+      "public", "added_since", "modified_since", "owner"]
   }
 }
 ```
