@@ -2,10 +2,12 @@
 
 # Configuration
 
-Super users may configure the API using the Settings > API form.
+Super users can configure the API using the Settings > API form.
 
 * Enable/disable the API (default: enabled)
 * Adjust the amount of results per page (default: 50)
+
+All users with log in credentials can create and rescind API keys using their Edit User form. API keys are tied to and have all the permissions of the user that created them. Treat keys as you would your password. Omeka provides the client's IP address and the time it was last accessed.
 
 # Extending the API
 
