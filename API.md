@@ -275,6 +275,8 @@ Possible properties within `metadata` (if it is not empty) are:
 * iptc
 * jpg
 
+`mime_type` within `metadata` is a string, and can differ from the `mime_type` property in the top level of the response. All other properties will be objects.
+
 ## Item Types
 
 Return data about item types:
