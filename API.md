@@ -265,6 +265,16 @@ GET /files/:id
 
 The `metadata` object contains data extracted by the [getId3 library](http://getid3.sourceforge.net/), and so its structure and content will vary widely based on the file type, what data the library is able to extract, and what data is embedded in the file.
 
+Possible properties within `metadata` (if it is not empty) are:
+
+* mime_type
+* video
+* audio
+* comments
+* comments_html
+* iptc
+* jpg
+
 ## Item Types
 
 Return data about item types:
