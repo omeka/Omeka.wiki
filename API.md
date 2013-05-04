@@ -83,12 +83,12 @@ public function filterApiExtendItems($extend, $args)
 yourdomain.com/api/
 ```
 
-## Authentication
-
-Resources must be accessible to the consumer, public or via API key authentication.
+## Global Parameters
 
 ### Parameters
-* **key**: string
+* **key**: string, API key authentication
+* **callback**: string, JSONP function name
+* **pretty_print**: boolean, Pretty print the JSON output
 
 ## Generic Requests
 
