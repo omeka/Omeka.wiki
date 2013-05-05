@@ -88,7 +88,7 @@ yourdomain.com/api/
 ### Parameters
 * **key**: string, API key authentication
 * **callback**: string, JSONP function name
-* **pretty_print**: boolean, Pretty print the JSON output
+* **pretty_print**: on/off, Pretty print the JSON output
 
 ## Generic Requests
 
