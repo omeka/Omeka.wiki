@@ -107,6 +107,22 @@ Return data about the specified resource (most often a specific record):
 GET /:resources/:id
 ```
 
+## Version
+
+Return the API version.
+
+```
+GET /version
+```
+
+### Response
+
+```json
+{
+  "version": "1.0"
+}
+```
+
 ## Resources
 
 Return available API resources (must be registered) and information about them:
