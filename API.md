@@ -46,7 +46,16 @@ public function filterApiResources($apiResources)
 }
 ```
 
-If not given, **module** and **controller** fall back to their defaults, "default" and "api". Resources using the default controller MUST include a **record_type**. Records must extend `Omeka_Record_AbstractRecord` and implement the `Omeka_Api_RecordInterface` interface. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
+If not given, **module** and **controller** fall back to their defaults, "default" and "api". Resources using the default controller MUST include a **record_type**. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
+
+Supply data for your record type to the API by creating an additional model called `Api_{YourRecordType}` which extends `Omeka_Record_Api_AbstractRecordAdapter`. It should reside in your plugin's `models` directory in a subdirectory called `Api`. The name of the file within that `Api` subdirectory should simply be the same as the name of the file for the basic record type:
+
+    /MyPlugin
+        /models
+            MyModel.php
+            /Api
+                MyModel.php (contains `class Api_MyModel extends Omeka_Record_Api_AbstractRecordAdapter`)
+
 
 ## Extend Existing Resources
 
