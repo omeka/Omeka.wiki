@@ -33,7 +33,7 @@ public function filterApiResources($apiResources)
 
 If not given, **module** and **controller** fall back to their defaults, "default" and "api". Resources using the default controller MUST include a **record_type**. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
 
-## Resource Record Type
+## Using the Default Controller
 
 When using the default controller, your record must have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
 
