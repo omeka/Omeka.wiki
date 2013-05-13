@@ -2,7 +2,7 @@
 
 * [Configuration](https://github.com/omeka/Omeka/wiki/API-:-Configuration)
 * [Extending the API](https://github.com/omeka/Omeka/wiki/API-:-Extending-the-API)
-* [Requests](API-:-Requests)
+* [Requests](https://github.com/omeka/Omeka/wiki/API-:-Requests)
   * [Version](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Version)
 
 ## Resources
