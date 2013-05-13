@@ -35,14 +35,7 @@ If not given, **module** and **controller** fall back to their defaults, "defaul
 
 ## Resource Record Type
 
-Supply data for your record type to the API by creating an additional model called `Api_{YourRecordType}` which extends `Omeka_Record_Api_AbstractRecordAdapter`. It should reside in your plugin's models/ directory in a subdirectory called Api/. The name of the file within that Api/ subdirectory should be the same as the name of the file for the basic record type:
-
-    /MyPlugin
-        /models
-            MyModel.php
-            /Api
-                MyModel.php (contains `class Api_MyModel extends Omeka_Record_Api_AbstractRecordAdapter`)
-
+Your record must have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api, e.g. YourPlugin/models/Api/YourRecordType.php. This adapter is responsible for building representations of your record and setting properties to your record.
 
 ## Extend Existing Resources
 
