@@ -4,31 +4,7 @@
 * [Extending the API](https://github.com/omeka/Omeka/wiki/API-:-Extending-the-API)
 * [Requests](https://github.com/omeka/Omeka/wiki/API-:-Requests)
   * [Version](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Version)
-
-## Resources
-
-Return available API resources (must be registered) and information about them:
-
-```
-GET /resources
-```
-
-### Response
-
-```json
-{
-  "resources": {
-    "controller": "resources",
-    "actions": ["index", "get"]
-  },
-  "items": {
-    "record_type": "Item",
-    "actions": ["index", "get", "post", "put", "delete"],
-    "index_params": ["collection", "item_type", "featured", 
-      "public", "added_since", "modified_since", "owner"]
-  }
-}
-```
+  * [Resources](https://github.com/omeka/Omeka/wiki/API-:-Resources)
 
 ## Collections
 
