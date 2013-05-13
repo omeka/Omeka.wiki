@@ -1,3 +1,5 @@
+* [API Index](https://github.com/omeka/Omeka/wiki/API)
+
 ## Register Your Resource
 
 You can extend the API to include custom resources. In your plugin, register your resource using the **api_resources** filter, following this format:
