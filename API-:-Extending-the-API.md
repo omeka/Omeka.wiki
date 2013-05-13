@@ -35,7 +35,9 @@ If not given, **module** and **controller** fall back to their defaults, "defaul
 
 ## Using the Default Controller
 
-When using the default controller, your record must have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
+Records using the default controller must implement `Zend_Acl_Resource_Interface` by including a `getResourceId()` method that returns the ACL resource identifier associated with your record type.
+
+Your record must have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
 
 For example, an API adapter for `YourRecordType` saved to YourPlugin/models/Api/YourRecordType.php:
 
@@ -57,8 +59,6 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 }
 
 ```
-
-Records using the default controller must implement `Zend_Acl_Resource_Interface` by including a `getResourceId()` method that returns the ACL resource identifier associated with your record type.
 
 ## Extending Existing Resources
 
