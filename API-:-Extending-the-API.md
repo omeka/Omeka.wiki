@@ -58,7 +58,7 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 
 ```
 
-Records using the default controller must implement `Zend_Acl_Resource_Interface` by including a `getResourceId()` method that returns the ACL resource identifier associated with your record.
+Records using the default controller must implement `Zend_Acl_Resource_Interface` by including a `getResourceId()` method that returns the ACL resource identifier associated with your record type.
 
 ## Extend Existing Resources
 
