@@ -17,15 +17,13 @@ GET /users/:id
 ### Response
 
 ```json
-[
-  {
-    "id": 1,
-    "url": "/users/1",
-    "username": "janedoe",
-    "name": "Jane Doe",
-    "email": "janedoe@example.com",
-    "active": true,
-    "role": "super"
-  }
-]
+{
+  "id": 1,
+  "url": "/users/1",
+  "username": "janedoe",
+  "name": "Jane Doe",
+  "email": "janedoe@example.com",
+  "active": true,
+  "role": "super"
+}
 ```
