@@ -1,6 +1,6 @@
-## Global Configuration
-
 * [API Index](https://github.com/omeka/Omeka/wiki/API)
+
+## Global Configuration
 
 Super users can configure the API using the Settings > API form.
 
