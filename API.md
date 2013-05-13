@@ -2,6 +2,8 @@
 
 * [Configuration](https://github.com/omeka/Omeka/wiki/API-:-Configuration)
 * [Extending the API](https://github.com/omeka/Omeka/wiki/API-:-Extending-the-API)
+* [Requests]
+  * [Version](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Version)
 
 # Requests
 
@@ -33,22 +35,6 @@ Return data about the specified resource (most often a specific record):
 
 ```
 GET /:resources/:id
-```
-
-## Version
-
-Return the API version.
-
-```
-GET /version
-```
-
-### Response
-
-```json
-{
-  "version": "1.0"
-}
 ```
 
 ## Resources
