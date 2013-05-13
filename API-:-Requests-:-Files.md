@@ -1,0 +1,60 @@
+Return data about files:
+
+```
+GET /files
+```
+
+### Parameters
+* **item**: integer
+* **order**: integer
+* **size_greater_than**: integer
+* **has_derivative_image**: boolean
+* **mime_type**: string
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
+
+Return data about the specified item:
+
+```
+GET /files/:id
+```
+
+### Response
+ 
+```json
+[
+  {
+    "id": 1,
+    "url": "/files/1",
+    "item": {"id": 1, "url": "/items/1"},
+    "order": null,
+    "size": 1953540,
+    "has_derivative_images": true,
+    "authentication": "f6089bca39470e8c19410242061b1f78",
+    "mime_type": "audio/mpeg",
+    "type_os": "MPEG ADTS, v1, 128 kbps, 44.1 kHz, JntStereo",
+    "filename": "54a21c1552feef92069d504fbaf145a8.mp3",
+    "original_filename": "1ATwUDzA3SCU.128.mp3",
+    "added": "2013-03-27T08:17:37+00:00",
+    "modified": "2013-04-21T15:05:07+00:00", 
+    "stored": true,
+    "metadata": {},
+    "element_texts": {"count": 100, "url": "/element_texts?record_type=file&record_id=1"}
+  }
+]
+```
+### Note on "metadata"
+
+The `metadata` object contains data extracted by the [getId3 library](http://getid3.sourceforge.net/), and so its structure and content will vary widely based on the file type, what data the library is able to extract, and what data is embedded in the file.
+
+Possible properties within `metadata` (if it is not empty) are:
+
+* mime_type
+* video
+* audio
+* comments
+* comments_html
+* iptc
+* jpg
+
+`mime_type` within `metadata` is a string, and can differ from the `mime_type` property in the top level of the response. All other properties will be objects.
