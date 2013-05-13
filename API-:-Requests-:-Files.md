@@ -22,26 +22,24 @@ GET /files/:id
 ### Response
  
 ```json
-[
-  {
-    "id": 1,
-    "url": "/files/1",
-    "item": {"id": 1, "url": "/items/1"},
-    "order": null,
-    "size": 1953540,
-    "has_derivative_images": true,
-    "authentication": "f6089bca39470e8c19410242061b1f78",
-    "mime_type": "audio/mpeg",
-    "type_os": "MPEG ADTS, v1, 128 kbps, 44.1 kHz, JntStereo",
-    "filename": "54a21c1552feef92069d504fbaf145a8.mp3",
-    "original_filename": "1ATwUDzA3SCU.128.mp3",
-    "added": "2013-03-27T08:17:37+00:00",
-    "modified": "2013-04-21T15:05:07+00:00", 
-    "stored": true,
-    "metadata": {},
-    "element_texts": {"count": 100, "url": "/element_texts?record_type=file&record_id=1"}
-  }
-]
+{
+  "id": 1,
+  "url": "/files/1",
+  "item": {"id": 1, "url": "/items/1"},
+  "order": null,
+  "size": 1953540,
+  "has_derivative_images": true,
+  "authentication": "f6089bca39470e8c19410242061b1f78",
+  "mime_type": "audio/mpeg",
+  "type_os": "MPEG ADTS, v1, 128 kbps, 44.1 kHz, JntStereo",
+  "filename": "54a21c1552feef92069d504fbaf145a8.mp3",
+  "original_filename": "1ATwUDzA3SCU.128.mp3",
+  "added": "2013-03-27T08:17:37+00:00",
+  "modified": "2013-04-21T15:05:07+00:00", 
+  "stored": true,
+  "metadata": {},
+  "element_texts": {"count": 100, "url": "/element_texts?record_type=file&record_id=1"}
+}
 ```
 ### Note on "metadata"
 
