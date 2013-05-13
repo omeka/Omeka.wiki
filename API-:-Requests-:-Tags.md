@@ -1,3 +1,5 @@
+Return data about tags:
+
 ```
 GET /tags
 ```
