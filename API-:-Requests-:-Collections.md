@@ -1,5 +1,3 @@
-## Collections
-
 Return data about collections:
 
 ```
