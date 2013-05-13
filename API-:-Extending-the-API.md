@@ -1,6 +1,6 @@
 * [API Index](https://github.com/omeka/Omeka/wiki/API)
 
-## Register Your Resource
+## Registering Your Resource
 
 You can extend the API to include custom resources. In your plugin, register your resource using the **api_resources** filter, following this format:
 
@@ -60,7 +60,7 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 
 Records using the default controller must implement `Zend_Acl_Resource_Interface` by including a `getResourceId()` method that returns the ACL resource identifier associated with your record type.
 
-## Extend Existing Resources
+## Extending Existing Resources
 
 You can extend the representations of existing resources by using the **api_extend_*** filter, where * is the resource you want to extend.
 
