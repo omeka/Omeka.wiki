@@ -38,7 +38,14 @@ GET /files/:id
   "modified": "2013-04-21T15:05:07+00:00", 
   "stored": true,
   "metadata": {},
-  "element_texts": {"count": 100, "url": "/element_texts?record_type=file&record_id=1"}
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element_set": {"id": 1, "url": "/element_sets/1", "name": "Dublin Core"},
+      "element": {"id": 1, "url": "/elements/1", "name": "Title"}
+    }
+  ]
 }
 ```
 ### Note on "metadata"
