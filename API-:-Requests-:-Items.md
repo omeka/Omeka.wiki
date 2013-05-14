@@ -33,6 +33,13 @@ GET /items/:id
   "added": "2013-03-27T08:17:37+00:00",
   "modified": "2013-04-21T15:05:07+00:00", 
   "files": {"count": 100, "url": "/files?item=1"},
-  "element_texts": {"count": 100, "url": "/element_texts?record_type=item&record_id=1"}
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element_set": {"id": 1, "url": "/element_sets/1", "name": "Dublin Core"},
+      "element": {"id": 1, "url": "/elements/1", "name": "Title"}
+    }
+  ]
 }
 ```
