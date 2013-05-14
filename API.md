@@ -11,7 +11,6 @@
   * [Item Types](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Item-Types)
   * [Element Sets](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Element-Sets)
   * [Elements](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Elements)
-  * [Element Texts](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Element-Texts)
   * [Users](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Users)
   * [Tags](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Tags)
   * [Plugins](https://github.com/omeka/Omeka/wiki/API-:-Requests-:-Plugins)
