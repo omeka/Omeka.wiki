@@ -6,6 +6,8 @@
 
 Return data about the specified collection.
 
+### Request
+
 ```
 GET /collections/:id
 ```
