@@ -84,7 +84,7 @@ POST /items
 
 ### Response
 
-```
+```header
 Location: http://yourdomain.com/api/items/:id
 ```
 
