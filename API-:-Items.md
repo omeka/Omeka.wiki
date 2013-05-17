@@ -14,20 +14,20 @@ GET /items/:id
 {
   "id": 1,
   "url": "/items/1",
-  "item_type": {"id": 1, "url": "/item_types/1", "name": "Text"},
-  "collection": {"id": 1, "url": "/collections/1"},
-  "owner": {"id": 1, "url": "/users/1"},
+  "item_type": {"id": 1, "url": "http://yourdomain.com/api/item_types/1", "name": "Text"},
+  "collection": {"id": 1, "url": "http://yourdomain.com/api/collections/1"},
+  "owner": {"id": 1, "url": "http://yourdomain.com/api/users/1"},
   "public": true,
   "featured": false,
   "added": "2013-03-27T08:17:37+00:00",
   "modified": "2013-04-21T15:05:07+00:00", 
-  "files": {"count": 100, "url": "/files?item=1"},
+  "files": {"count": 100, "url": "http://yourdomain.com/api/files?item=1"},
   "element_texts": [
     {
       "html": false,
       "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "element_set": {"id": 1, "url": "/element_sets/1", "name": "Dublin Core"},
-      "element": {"id": 1, "url": "/elements/1", "name": "Title"}
+      "element_set": {"id": 1, "url": "http://yourdomain.com/api/element_sets/1", "name": "Dublin Core"},
+      "element": {"id": 1, "url": "http://yourdomain.com/api/elements/1", "name": "Title"}
     }
   ]
 }
