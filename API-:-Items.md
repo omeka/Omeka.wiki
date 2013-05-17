@@ -14,8 +14,6 @@ GET /items/:id
 
 ### Response
 
-A JSON item representation.
-
 ```json
 {
   "id": 1,
