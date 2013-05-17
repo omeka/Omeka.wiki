@@ -4,6 +4,15 @@
 yourdomain.com/api/
 ```
 
+## Pagination
+
+```header
+Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first", 
+      <http://localhost/omeka/api/items?page=10&per_page=50>; rel="last", 
+      <http://localhost/omeka/api/items?page=1&per_page=50>; rel="previous", 
+      <http://localhost/omeka/api/items?page=3&per_page=50>; rel="next"
+```
+
 ## Global Parameters
 
 ### Parameters
