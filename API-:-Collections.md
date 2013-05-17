@@ -2,7 +2,7 @@
 * [GET collections](https://github.com/omeka/Omeka/wiki/API-:-Collections#get-collections)
 * [POST collection](https://github.com/omeka/Omeka/wiki/API-:-Collections#post-collection)
 
-## GET item
+## GET collection
 
 Return data about the specified collection.
 
@@ -33,7 +33,7 @@ GET /collections/:id
 }
 ```
 
-## GET items
+## GET collections
 
 Return data about collections.
 
