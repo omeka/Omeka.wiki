@@ -1,19 +1,8 @@
-Return data about items:
+## GET item
 
-```
-GET /items
-```
+Return data about the specified item.
 
-### Parameters
-* **collection**: integer
-* **item_type**: integer
-* **featured**: boolean
-* **public**: boolean
-* **added_since**: string (ISO 8601)
-* **modified_since**: string (ISO 8601)
-* **owner** (user): integer
-
-Return data about the specified item:
+### Request
 
 ```
 GET /items/:id
@@ -43,3 +32,56 @@ GET /items/:id
   ]
 }
 ```
+
+## GET items
+
+Return data about items.
+
+### Request
+
+```
+GET /items
+```
+
+#### Parameters
+* **collection**: integer
+* **item_type**: integer
+* **featured**: boolean
+* **public**: boolean
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
+* **owner** (user): integer
+
+### Response
+
+An array of item objects (see above).
+
+## POST item
+
+Create a new item.
+
+### Request
+
+```
+POST /items
+```
+
+```json
+{
+  "item_type": {"id": 1},
+  "collection": {"id": 1},
+  "public": true,
+  "featured": false,
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element": {"id": 1}
+    }
+  ]
+}
+```
+
+### Response
+
+An item object (see above).
