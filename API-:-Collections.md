@@ -1,17 +1,10 @@
-Return data about collections:
+* [GET collection](https://github.com/omeka/Omeka/wiki/API-:-Collections#get-collection)
+* [GET collections](https://github.com/omeka/Omeka/wiki/API-:-Collections#get-collections)
+* [POST collection](https://github.com/omeka/Omeka/wiki/API-:-Collections#post-collection)
 
-```
-GET /collections
-```
+## GET item
 
-### Parameters
-* **public**: boolean
-* **featured**: boolean
-* **added_since**: string (ISO 8601)
-* **modified_since**: string (ISO 8601)
-* **owner** (user): integer
-
-Return data about the specified collection:
+Return data about the specified collection.
 
 ```
 GET /collections/:id
@@ -39,3 +32,56 @@ GET /collections/:id
   ]
 }
 ```
+
+## GET items
+
+Return data about collections.
+
+### Request
+
+```
+GET /collections
+```
+
+#### Parameters
+* **public**: boolean
+* **featured**: boolean
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
+* **owner** (user): integer
+
+### Response
+
+An array of JSON collection representations (see above).
+
+## POST collection
+
+Create a new collection.
+
+### Request
+
+```
+POST /items
+```
+
+```json
+{
+  "public": true,
+  "featured": false,
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element": {"id": 1}
+    }
+  ]
+}
+```
+
+### Response
+
+```header
+Location: http://yourdomain.com/api/collections/:id
+```
+
+An JSON representation of the newly created collection (see above).
