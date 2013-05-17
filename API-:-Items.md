@@ -84,4 +84,8 @@ POST /items
 
 ### Response
 
-An item object (see above).
+```
+Location: http://yourdomain.com/api/items/:id
+```
+
+An JSON representation of the newly created item (see above).
