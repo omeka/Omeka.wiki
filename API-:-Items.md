@@ -54,7 +54,7 @@ GET /items
 
 ### Response
 
-An array of item objects (see above).
+An array of JSON item representations (see above).
 
 ## POST item
 
