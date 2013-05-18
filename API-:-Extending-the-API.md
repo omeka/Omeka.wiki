@@ -6,7 +6,7 @@ You can extend the API to include custom resources. Most resources are correlate
 <?php
 public function filterApiResources($apiResources)
 {
-    // For the path: /api/your_resources/:id
+    // For the resource URI: /api/your_resources/[:id]
     $apiResources['your_resources'] = array(
         // Module associated with your resource.
         'module' => 'your-plugin-name', 
@@ -31,7 +31,7 @@ public function filterApiResources($apiResources)
 If not given, **module** and **controller** fall back to their defaults, "default" and "api". Resources using the default controller MUST include a **record_type**. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
 
 ## Using the Default Controller
-Records using the default controller must have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
+If your resource corresponds to an Omeka record, we highly recommend that you use the default controller. Doing so will ensure consistent behavior across resources. These records must extend `Omeka_Record_AbstractRecord`, implement `Zend_Acl_Resource_Interface`, and have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
 
 For example, an API adapter for `YourRecordType` saved to YourPlugin/models/Api/YourRecordType.php:
 
@@ -53,7 +53,7 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 }
 
 ```
-`Omeka_Record_Api_AbstractRecordAdapter` provides convenience methods that make representation and record building easier:
+`Omeka_Record_Api_AbstractRecordAdapter` provides a few convenience methods that make representation and record building easier:
 * `getResourceUrl($uri)`: Get the absolute URL to the passed resource. The convention is to provide an absolute URL to all resources in your representations, identified by the "url" key. This follows a hypermedia approach to API design, offering the client an easy way to consume and locate available resources.
 * `getDate($date)`: Format a date string as an ISO 8601 date, UTC timezone. The convention is to convert all dates to this format.
 * `getElementTextRepresentations($record)`: Get representations of element texts belonging to a record. The record must initialize the ElementText mixin.
