@@ -1,5 +1,4 @@
 ## URL
-
 ```
 yourdomain.com/api/
 ```
@@ -14,31 +13,23 @@ Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first",
 ```
 
 ## Global Parameters
-
-### Parameters
 * **key**: string, API key authentication
 * **callback**: string, JSONP function name
 * **pretty_print**: on/off, Pretty print the JSON output
 
 ## Generic Requests
-
 Return data about the specified resource (most often a specific record):
-
 ```
 GET /:resources/:id
 ```
 
 Return data about resources (most often records):
-
 ```
 GET /:resources
 ```
-
-### Parameters
 * **page**: integer
 
 Create a new resource:
-
 ```
 POST /:resources
 ```
