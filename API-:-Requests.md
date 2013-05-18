@@ -12,7 +12,7 @@ Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first",
       <http://localhost/omeka/api/items?page=3&per_page=50>; rel="next"
 ```
 
-## Global Parameters
+## Global GET Parameters
 * **key**: string, API key authentication
 * **callback**: string, JSONP function name
 * **pretty_print**: on/off, Pretty print the JSON output
