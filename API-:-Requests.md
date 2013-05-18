@@ -5,7 +5,7 @@ yourdomain.com/api/
 ```
 
 ## Pagination
-
+For index requests using the defualt controller, pagination is set in the response's `Link` header:
 ```header
 Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first", 
       <http://localhost/omeka/api/items?page=10&per_page=50>; rel="last", 
@@ -22,6 +22,12 @@ Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first",
 
 ## Generic Requests
 
+Return data about the specified resource (most often a specific record):
+
+```
+GET /:resources/:id
+```
+
 Return data about resources (most often records):
 
 ```
@@ -31,8 +37,8 @@ GET /:resources
 ### Parameters
 * **page**: integer
 
-Return data about the specified resource (most often a specific record):
+Create a new resource:
 
 ```
-GET /:resources/:id
+POST /:resources
 ```
