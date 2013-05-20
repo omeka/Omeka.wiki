@@ -3,17 +3,14 @@
 * [POST item](https://github.com/omeka/Omeka/wiki/API-:-Items#post-item)
 
 ## GET item
-
 Return data about the specified item.
 
 ### Request
-
 ```
 GET /items/:id
 ```
 
 ### Response
-
 ```json
 {
   "id": 1,
@@ -38,11 +35,9 @@ GET /items/:id
 ```
 
 ## GET items
-
 Return data about items.
 
 ### Request
-
 ```
 GET /items
 ```
@@ -61,11 +56,9 @@ GET /items
 An array of JSON item representations (see above).
 
 ## POST item
-
 Create a new item.
 
 ### Request
-
 ```
 POST /items
 ```
@@ -87,7 +80,6 @@ POST /items
 ```
 
 ### Response
-
 ```header
 Location: http://yourdomain.com/api/items/:id
 ```
