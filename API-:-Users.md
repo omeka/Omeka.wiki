@@ -1,21 +1,14 @@
-Return data about users:
+* [GET user](https://github.com/omeka/Omeka/wiki/API-:-Users#get-user)
 
-```
-GET /users
-```
+## GET user
+Return data about the specified user.
 
-### Parameters
-* **active**: boolean
-* **role**: string
-
-Return data about the specified item:
-
+### Request
 ```
 GET /users/:id
 ```
 
 ### Response
-
 ```json
 {
   "id": 1,
