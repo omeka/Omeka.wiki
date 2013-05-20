@@ -20,3 +20,9 @@ GET /users/:id
   "role": "super"
 }
 ```
+
+## GET users
+Users cannot be browsed.
+
+## POST user
+Users cannot be created.
