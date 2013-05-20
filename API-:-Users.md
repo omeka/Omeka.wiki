@@ -1,4 +1,6 @@
 * [GET user](https://github.com/omeka/Omeka/wiki/API-:-Users#get-user)
+* [GET users](https://github.com/omeka/Omeka/wiki/API-:-Users#get-users)
+* [POST user](https://github.com/omeka/Omeka/wiki/API-:-Users#post-user)
 
 ## GET user
 Return data about the specified user.
