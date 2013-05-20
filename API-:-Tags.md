@@ -16,7 +16,7 @@ GET /tag
   "id": 1,
   "url": "http://yourdomain.com/api/tags/1",
   "name": "foo"
-},
+}
 ```
 
 ## GET items
