@@ -1,7 +1,3 @@
-* [GET collection](https://github.com/omeka/Omeka/wiki/API-:-Collections#get-collection)
-* [GET collections](https://github.com/omeka/Omeka/wiki/API-:-Collections#get-collections)
-* [POST collection](https://github.com/omeka/Omeka/wiki/API-:-Collections#post-collection)
-
 ## GET collection
 Return data about the specified collection.
 
