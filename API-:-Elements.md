@@ -30,7 +30,6 @@ GET /elements
 
 #### Parameters
 * **element_set**: integer
-* **order**: integer
 * **name**: string
 
 ### Response
