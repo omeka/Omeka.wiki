@@ -14,7 +14,7 @@ GET /items/:id
 ```json
 {
   "id": 1,
-  "url": "/items/1",
+  "url": "http://yourdomain.com/api/items/1",
   "item_type": {"id": 1, "url": "http://yourdomain.com/api/item_types/1", "name": "Text"},
   "collection": {"id": 1, "url": "http://yourdomain.com/api/collections/1"},
   "owner": {"id": 1, "url": "http://yourdomain.com/api/users/1"},
@@ -23,6 +23,13 @@ GET /items/:id
   "added": "2013-03-27T08:17:37+00:00",
   "modified": "2013-04-21T15:05:07+00:00", 
   "files": {"count": 100, "url": "http://yourdomain.com/api/files?item=1"},
+  "tags": [
+    {
+      "id": 1, 
+      "url": "http://yourdomain.com/api/tags/1", 
+      "name": "foo"
+    }
+  ]
   "element_texts": [
     {
       "html": false,
@@ -69,6 +76,10 @@ POST /items
   "collection": {"id": 1},
   "public": true,
   "featured": false,
+  "tags": [
+    {"name": "foo"},
+    {"name": "bar"} 
+  ]
   "element_texts": [
     {
       "html": false,
