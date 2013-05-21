@@ -1,7 +1,3 @@
-* [GET item](https://github.com/omeka/Omeka/wiki/API-:-Items#get-item)
-* [GET items](https://github.com/omeka/Omeka/wiki/API-:-Items#get-items)
-* [POST item](https://github.com/omeka/Omeka/wiki/API-:-Items#post-item)
-
 ## GET item
 Return data about the specified item.
 
