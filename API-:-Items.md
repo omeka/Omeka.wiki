@@ -55,7 +55,6 @@ GET /items
 * **owner** (user): integer
 
 ### Response
-
 An array of JSON item representations (see above).
 
 ## POST item
