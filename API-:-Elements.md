@@ -16,7 +16,6 @@ GET /elements/:id
   "description": "Any textual data included in the document",
   "comment": null,
   "element_set": {"id": 1, "url": "http://yourdomain.com/api/element_sets/1"},
-  "element_texts": {"count": 100, "url": "http://yourdomain.com/api/element_texts?element=1"}
 }
 ```
 
