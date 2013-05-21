@@ -33,3 +33,28 @@ GET /elements
 
 ### Response
 An array of JSON element representations (see above).
+
+## POST element
+Create a new element.
+
+### Request
+```
+POST /elements
+```
+
+```json
+{
+  "order": 1,
+  "name": "Foo",
+  "description": "Foo description.",
+  "comment": "Foo comment.",
+  "element_set": {"id": 1}
+}
+```
+
+### Response
+```header
+Location: http://yourdomain.com/api/elements/:id
+```
+
+An JSON representation of the newly created element (see above).
