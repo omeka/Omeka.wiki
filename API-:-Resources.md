@@ -1,5 +1,5 @@
 ## GET resource
-Individual resources cannot be requested.
+Individual resources cannot be shown.
 
 ## GET resources
 Return available API resources and information about them.
