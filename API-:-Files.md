@@ -1,26 +1,12 @@
-Return data about files:
+## GET file
+Return data about the specified file.
 
-```
-GET /files
-```
-
-### Parameters
-* **item**: integer
-* **order**: integer
-* **size_greater_than**: integer
-* **has_derivative_image**: boolean
-* **mime_type**: string
-* **added_since**: string (ISO 8601)
-* **modified_since**: string (ISO 8601)
-
-Return data about the specified item:
-
+### Request
 ```
 GET /files/:id
 ```
 
 ### Response
- 
 ```json
 {
   "id": 1,
@@ -53,7 +39,6 @@ GET /files/:id
 The `metadata` object contains data extracted by the [getId3 library](http://getid3.sourceforge.net/), and so its structure and content will vary widely based on the file type, what data the library is able to extract, and what data is embedded in the file.
 
 Possible properties within `metadata` (if it is not empty) are:
-
 * mime_type
 * video
 * audio
@@ -63,3 +48,22 @@ Possible properties within `metadata` (if it is not empty) are:
 * jpg
 
 `mime_type` within `metadata` is a string, and can differ from the `mime_type` property in the top level of the response. All other properties will be objects.
+
+## GET files
+Return data about files.
+
+### Request
+```
+GET /files
+```
+
+#### Parameters
+* **item**: integer
+* **order**: integer
+* **size_greater_than**: integer
+* **has_derivative_image**: boolean
+* **mime_type**: string
+* **added_since**: string (ISO 8601)
+* **modified_since**: string (ISO 8601)
+
+## POST files
