@@ -30,11 +30,11 @@ GET /item_types
 * **name**: string
 
 ## POST item type
-Create a new item.
+Create a new item type.
 
 ### Request
 ```
-POST /items
+POST /item_types
 ```
 
 ```json
