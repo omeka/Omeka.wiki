@@ -29,7 +29,7 @@ GET /plugins
 * **active**: boolean
 
 ### Response
-
+An array of JSON plugin representations (see above).
 
 ## POST plugin
 Plugins cannot be created.
