@@ -1,20 +1,12 @@
-Return data about item types:
+## GET item type
+Return data about the specified item type.
 
-```
-GET /item_types
-```
-
-### Parameters
-* **name**: string
-
-Return data about the specified item type:
-
+### Request
 ```
 GET /item_types/:id
 ```
 
 ### Response
-
 ```json
 {
   "id": 1,
@@ -25,3 +17,40 @@ GET /item_types/:id
   "items": {"count": 100, "url": "/items?item_type=1"}
 }
 ```
+
+## GET item types
+Return data about item types.
+
+### Request
+```
+GET /item_types
+```
+
+#### Parameters
+* **name**: string
+
+## POST item type
+Create a new item.
+
+### Request
+```
+POST /items
+```
+
+```json
+{
+  "name": "Text",
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "elements": [
+    {"id": 1},
+    {"id": 2}
+  ]
+}
+```
+
+### Response
+```header
+Location: http://yourdomain.com/api/item_types/:id
+```
+
+An JSON representation of the newly created item type (see above).
