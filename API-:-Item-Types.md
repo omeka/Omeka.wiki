@@ -29,6 +29,9 @@ GET /item_types
 #### Parameters
 * **name**: string
 
+### Response
+An array of JSON item type representations (see above).
+
 ## POST item type
 Create a new item type.
 
