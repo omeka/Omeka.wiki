@@ -1,7 +1,7 @@
 * [API Index](https://github.com/omeka/Omeka/wiki/API)
 
 ## Registering Your Resource
-You can extend the API to include custom resources. Most resources are correlated to Omeka records, but you may include non-record resources as well. In your plugin, register your resource using the **api_resources** filter, following this format:
+You can extend the API to include custom resources. Most resources are correlated to Omeka records, but you may include non-record resources as well. In your plugin, register your resource using the `api_resources` filter, following this format:
 ```php
 <?php
 public function filterApiResources($apiResources)
@@ -28,7 +28,7 @@ public function filterApiResources($apiResources)
     return $apiResources;
 }
 ```
-If not given, **module** and **controller** fall back to their defaults, "default" and "api". Resources using the default controller MUST include a **record_type**. Remove **actions** that are not wanted or not implemented. For index actions, all GET parameters must be registered with the **index_params** whitelist.
+If not given, `module` and `controller` fall back to their defaults, "default" and "api". Resources using the default controller MUST include a `record_type`. Remove `actions` that are not wanted or not implemented. For index actions, all GET parameters must be registered with the `index_params` whitelist.
 
 ## Using the Default Controller
 If your resource corresponds to an Omeka record, we highly recommend that you use the default controller. Doing so will ensure consistent behavior across resources. These records must extend `Omeka_Record_AbstractRecord`, implement `Zend_Acl_Resource_Interface`, and have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
@@ -60,7 +60,7 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 * `setElementTextData($record, $data)`: Set element text data to a record. The record must initialize the ElementText mixin.
 
 ## Extending Existing Resources
-You can extend the representations of existing resources by using the **api_extend_*** filter, where * is the resource you want to extend.
+You can extend the representations of existing resources by using the `api_extend_*` filter, where * is the resource you want to extend.
 ```php
 <?php
 public function filterApiExtendItems($extend, $args)
