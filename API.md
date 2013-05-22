@@ -4,7 +4,6 @@
 * [Extending the API](https://github.com/omeka/Omeka/wiki/API-:-Extending-the-API)
 * [Requests](https://github.com/omeka/Omeka/wiki/API-:-Requests)
 * Resources
-  * [Version](https://github.com/omeka/Omeka/wiki/API-:-Version)
   * [Resources](https://github.com/omeka/Omeka/wiki/API-:-Resources)
   * [Collections](https://github.com/omeka/Omeka/wiki/API-:-Collections)
   * [Items](https://github.com/omeka/Omeka/wiki/API-:-Items)
