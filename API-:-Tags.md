@@ -1,7 +1,3 @@
-* [GET tag](https://github.com/omeka/Omeka/wiki/API-:-Tags#get-tag)
-* [GET tags](https://github.com/omeka/Omeka/wiki/API-:-Tags#get-tags)
-* [POST tag](https://github.com/omeka/Omeka/wiki/API-:-Tags#post-tag)
-
 ## GET item
 Return data about the specified tag.
 
