@@ -14,13 +14,12 @@ GET /resources
 {
   "resources": {
     "controller": "resources",
-    "actions": ["index", "get"]
+    "actions": ["get"]
   },
   "items": {
     "record_type": "Item",
     "actions": ["index", "get", "post", "put", "delete"],
-    "index_params": ["collection", "item_type", "featured", 
-      "public", "added_since", "modified_since", "owner"]
+    "index_params": ["collection", "item_type", "featured", "public", "added_since", "modified_since", "owner"]
   }
 }
 ```
