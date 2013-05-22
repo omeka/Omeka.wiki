@@ -1,5 +1,21 @@
 ## GET plugin
-Individual plugins cannot be shown.
+Return data about the specified item.
+
+### Request
+```
+GET /plugins/:id
+```
+
+### Response
+```json
+{
+  "id": 1,
+  "url": "http://yourdomain/api/plugins/1",
+  "name": "ExhibitBuilder",
+  "active": true,
+  "version": "2.0"
+}
+```
 
 ## GET plugins
 Return data about plugins.
@@ -13,15 +29,7 @@ GET /plugins
 * **active**: boolean
 
 ### Response
-```json
-{
-  "id": 1,
-  "url": "/plugins/1",
-  "name": "ExhibitBuilder",
-  "active": true,
-  "version": "2.0"
-}
-```
+
 
 ## POST plugin
 Plugins cannot be created.
