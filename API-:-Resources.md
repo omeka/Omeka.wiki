@@ -25,4 +25,4 @@ GET /resources
 ```
 
 ## POST resource
-Resources cannot be created. They must be registered via the api_resources filter.
+Resources cannot be created. They must be registered via the `api_resources` filter.
