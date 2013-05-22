@@ -66,4 +66,7 @@ GET /files
 * **added_since**: string (ISO 8601)
 * **modified_since**: string (ISO 8601)
 
+### Response
+An array of JSON file representations (see above).
+
 ## POST files
