@@ -1,11 +1,15 @@
-Return available API resources (must be registered) and information about them:
+## GET resource
+Individual resources cannot be requested.
 
+## GET resources
+Return available API resources and information about them.
+
+### Request
 ```
 GET /resources
 ```
 
 ### Response
-
 ```json
 {
   "resources": {
@@ -20,3 +24,6 @@ GET /resources
   }
 }
 ```
+
+## POST resource
+Resources cannot be created. They must be registered via the api_resources filter.
