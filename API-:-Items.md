@@ -74,7 +74,7 @@ POST /items
   "tags": [
     {"name": "foo"},
     {"name": "bar"} 
-  ]
+  ],
   "element_texts": [
     {
       "html": false,
