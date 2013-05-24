@@ -70,3 +70,32 @@ GET /files
 An array of JSON file representations (see above).
 
 ## POST files
+Create a new file.
+
+### Request
+```
+POST /files
+```
+
+Requests must use the `multipart/form-data` content type. The content disposition name for the file must be `file`. The content disposition name for the JSON data must be `data`. Only one file may be uploaded at a time.
+
+```json
+{
+  "order": 2,
+  "item": {"id": 3},
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element": {"id": 1}
+    }
+  ]
+}
+```
+
+### Response
+```header
+Location: http://yourdomain.com/api/files/:id
+```
+
+An JSON representation of the newly created file (see above).
