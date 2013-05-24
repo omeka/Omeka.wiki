@@ -25,7 +25,7 @@ GET /items/:id
       "url": "http://yourdomain.com/api/tags/1", 
       "name": "foo"
     }
-  ]
+  ],
   "element_texts": [
     {
       "html": false,
