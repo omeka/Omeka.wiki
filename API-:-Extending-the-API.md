@@ -45,10 +45,16 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
         // Return a PHP array, representing the passed record.
     }
     
-    // Set data to a record.
-    public function setData(Omeka_Record_AbstractRecord $record, $data)
+    // Set data to a record during a POST request.
+    public function setPostData(Omeka_Record_AbstractRecord $record, $data)
     {
-        // Set properties directly to the record.
+        // Set properties directly to a new record.
+    }
+    
+    // Set data to a record during a PUT request.
+    public function setPutData(Omeka_Record_AbstractRecord $record, $data)
+    {
+        // Set properties directly to an existing record.
     }
 }
 
