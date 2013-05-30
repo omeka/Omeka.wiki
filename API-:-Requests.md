@@ -18,17 +18,23 @@ Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first",
 * **pretty_print**: on/off, Pretty print the JSON output
 
 ## Generic Requests
+
+### GET a resource
 Return data about the specified resource (most often a specific record):
 ```
 GET /:resources/:id
 ```
 
+### GET one or more resources
 Return data about resources (most often records):
 ```
 GET /:resources
 ```
 * **page**: integer
 
+A response of a resource using the default controller will include a non-standard `Omeka-Total-Results` header set to the total count of request results.
+
+### POST a resource
 Create a new resource:
 ```
 POST /:resources
