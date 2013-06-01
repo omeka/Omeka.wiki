@@ -30,6 +30,7 @@ GET /elements
 #### Parameters
 * **element_set**: integer
 * **name**: string
+* **item_type**: integer
 
 ### Response
 An array of JSON element representations (see above).
