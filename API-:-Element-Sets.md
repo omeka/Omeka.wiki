@@ -74,7 +74,7 @@ PUT /element_sets/:id
 An JSON representation of the newly edited element set (see above).
 
 ## DELETE element set
-Delete an element set.
+Delete an element set. "Dublin Core" and "Item Type Metadata" element sets may not be deleted.
 
 ### Request
 ```
