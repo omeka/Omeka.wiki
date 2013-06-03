@@ -59,3 +59,35 @@ Location: http://yourdomain.com/api/elements/:id
 ```
 
 An JSON representation of the newly created element (see above).
+
+## PUT element
+Edit an existing element.
+
+### Request
+```
+PUT /elements/:id
+```
+
+```json
+{
+  "order": 1,
+  "name": "Foo",
+  "description": "Foo description.",
+  "comment": "Foo comment.",
+  "element_set": {"id": 1}
+}
+```
+
+### Response
+An JSON representation of the newly edited element (see above).
+
+## DELETE element
+Delete an element.
+
+### Request
+```
+DELETE /elements/:id
+```
+
+### Response
+An `204 No Content` response.
