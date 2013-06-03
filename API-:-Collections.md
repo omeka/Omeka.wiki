@@ -105,7 +105,7 @@ Delete a collection.
 
 ### Request
 ```
-DELETE /items/:id
+DELETE /collections/:id
 ```
 
 ### Response
