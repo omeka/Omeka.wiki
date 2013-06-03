@@ -43,7 +43,6 @@ POST /element_sets
 
 ```json
 {
-  "record_type": null,
   "name": "Dublin Core",
   "description": "The Dublin Core metadata element set is common to all Omeka records."
 }
@@ -55,3 +54,32 @@ Location: http://yourdomain.com/api/element_sets/:id
 ```
 
 An JSON representation of the newly created element set (see above).
+
+## PUT element set
+Edit an existing element set.
+
+### Request
+```
+PUT /element_sets/:id
+```
+
+```json
+{
+  "name": "Dublin Core",
+  "description": "The Dublin Core metadata element set is common to all Omeka records."
+}
+```
+
+### Response
+An JSON representation of the newly edited element set (see above).
+
+## DELETE element set
+Delete an element set.
+
+### Request
+```
+DELETE /element_sets/:id
+```
+
+### Response
+An `204 No Content` response.
