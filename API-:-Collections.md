@@ -74,3 +74,28 @@ Location: http://yourdomain.com/api/collections/:id
 ```
 
 An JSON representation of the newly created collection (see above).
+
+## PUT collection
+Edit an existing collection.
+
+### Request
+```
+PUT /items
+```
+
+```json
+{
+  "public": true,
+  "featured": false,
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element": {"id": 1}
+    }
+  ]
+}
+```
+
+### Response
+An JSON representation of the newly edited collection (see above).
