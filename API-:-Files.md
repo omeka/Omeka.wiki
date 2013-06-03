@@ -99,3 +99,39 @@ Location: http://yourdomain.com/api/files/:id
 ```
 
 An JSON representation of the newly created file (see above).
+
+## PUT file
+Edit an existing file.
+
+### Request
+```
+PUT /files/:id
+```
+
+```json
+{
+  "order": 2,
+  "item": {"id": 3},
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element": {"id": 1}
+    }
+  ]
+}
+```
+
+### Response
+An JSON representation of the newly edited file (see above).
+
+## DELETE file
+Delete a file.
+
+### Request
+```
+DELETE /files/:id
+```
+
+### Response
+An `204 No Content` response.
