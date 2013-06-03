@@ -11,6 +11,12 @@ GET /files/:id
 {
   "id": 1,
   "url": "/files/1",
+  "file_urls": {
+    "original": "http://yourdomain.com/files/original/2b42672de6e47a67698a52e1415bd2c0.pdf",
+    "fullsize": "http://yourdomain.com/files/fullsize/2b42672de6e47a67698a52e1415bd2c0.jpg",
+    "thumbnail": "http://yourdomain.com/files/thumbnails/2b42672de6e47a67698a52e1415bd2c0.jpg",
+    "square_thumbnail": "http://yourdomain.com/files/square_thumbnails/2b42672de6e47a67698a52e1415bd2c0.jpg"
+        },
   "item": {"id": 1, "url": "/items/1"},
   "order": null,
   "size": 1953540,
