@@ -91,3 +91,28 @@ Location: http://yourdomain.com/api/items/:id
 ```
 
 An JSON representation of the newly created item (see above).
+
+## PUT item
+Edit an existing item.
+
+### Request
+```
+PUT /items/:id
+```
+
+```json
+```
+
+### Response
+An JSON representation of the newly edited item (see above).
+
+## DELETE item
+Delete an item.
+
+### Request
+```
+DELETE /items/:id
+```
+
+### Response
+An `204 No Content` response.
