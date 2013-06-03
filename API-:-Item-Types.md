@@ -62,3 +62,37 @@ Location: http://yourdomain.com/api/item_types/:id
 ```
 
 An JSON representation of the newly created item type (see above).
+
+## PUT item type
+Edit an existing item type.
+
+### Request
+```
+PUT /item_types/:id
+```
+
+```json
+{
+  "name": "Text",
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "elements": [
+    {"id": 1},
+    {"id": 2},
+    {"id": 3}
+  ]
+}
+```
+
+### Response
+An JSON representation of the newly edited item type (see above).
+
+## DELETE item type
+Delete an item type.
+
+### Request
+```
+DELETE /item_types/:id
+```
+
+### Response
+An `204 No Content` response.
