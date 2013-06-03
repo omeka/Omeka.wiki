@@ -14,9 +14,9 @@ GET /item_types/:id
   "name": "Text",
   "description": "A resource consisting primarily of words for reading.",
   "elements": [
-    {"id": 1, "order": 3},
-    {"id": 2, "order": 2},
-    {"id": 3, "order": 1},
+    {"id": 1},
+    {"id": 2},
+    {"id": 3}
   ],
   "items": {"count": 100, "url": "/items?item_type=1"}
 }
@@ -49,9 +49,9 @@ POST /item_types
   "name": "Text",
   "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
   "elements": [
-    {"id": 1, "order": 3},
-    {"id": 2, "order": 2},
-    {"id": 3, "order": 1},
+    {"id": 1},
+    {"id": 2},
+    {"id": 3}
   ]
 }
 ```
