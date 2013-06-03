@@ -101,6 +101,23 @@ PUT /items/:id
 ```
 
 ```json
+{
+  "item_type": {"id": 1},
+  "collection": {"id": 1},
+  "public": true,
+  "featured": false,
+  "tags": [
+    {"name": "foo"},
+    {"name": "bar"} 
+  ],
+  "element_texts": [
+    {
+      "html": false,
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      "element": {"id": 1}
+    }
+  ]
+}
 ```
 
 ### Response
