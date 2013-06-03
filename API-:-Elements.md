@@ -82,7 +82,7 @@ PUT /elements/:id
 An JSON representation of the newly edited element (see above).
 
 ## DELETE element
-Delete an element.
+Delete an element. Only elements belonging to the "Item Type Metadata" element set may be deleted.
 
 ### Request
 ```
