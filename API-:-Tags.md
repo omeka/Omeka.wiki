@@ -28,3 +28,14 @@ An array of JSON tag representations (see above).
 
 ## POST tag
 New tags must me created via the owner record.
+
+## DELETE tag
+Delete a tag.
+
+### Request
+```
+DELETE /tags/:id
+```
+
+### Response
+An `204 No Content` response.
