@@ -109,4 +109,4 @@ DELETE /items/:id
 ```
 
 ### Response
-An empty response.
+An `204 No Content` response.
