@@ -16,7 +16,7 @@ GET /files/:id
     "fullsize": "http://yourdomain.com/files/fullsize/2b42672de6e47a67698a52e1415bd2c0.jpg",
     "thumbnail": "http://yourdomain.com/files/thumbnails/2b42672de6e47a67698a52e1415bd2c0.jpg",
     "square_thumbnail": "http://yourdomain.com/files/square_thumbnails/2b42672de6e47a67698a52e1415bd2c0.jpg"
-        },
+  },
   "item": {"id": 1, "url": "/items/1"},
   "order": null,
   "size": 1953540,
