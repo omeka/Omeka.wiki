@@ -82,7 +82,6 @@ Requests must use the `multipart/form-data` content type. The content dispositio
 ```json
 {
   "order": 2,
-  "item": {"id": 3},
   "element_texts": [
     {
       "html": false,
@@ -111,7 +110,6 @@ PUT /files/:id
 ```json
 {
   "order": 2,
-  "item": {"id": 3},
   "element_texts": [
     {
       "html": false,
