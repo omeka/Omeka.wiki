@@ -51,7 +51,7 @@ Create a new collection.
 
 ### Request
 ```
-POST /items
+POST /collections
 ```
 
 ```json
@@ -80,7 +80,7 @@ Edit an existing collection.
 
 ### Request
 ```
-PUT /items
+PUT /collections/:id
 ```
 
 ```json
@@ -99,3 +99,14 @@ PUT /items
 
 ### Response
 An JSON representation of the newly edited collection (see above).
+
+## DELETE collection
+Delete a collection.
+
+### Request
+```
+DELETE /items/:id
+```
+
+### Response
+An empty response.
