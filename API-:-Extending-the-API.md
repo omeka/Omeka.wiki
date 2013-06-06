@@ -7,6 +7,7 @@ You can extend the API to include custom resources. Most resources are correlate
 ```php
 <?php
 protected $_filters = array('api_resources');
+
 public function filterApiResources($apiResources)
 {
     // For the resource URI: /api/your_resources/[:id]
@@ -74,6 +75,7 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 By implementing `Zend_Acl_Resource_Interface`, you record class must include the `getResourceId()` method. This identifies your record as relating to a unique ACL resource ID, which is used during permission checks, often automatically.
 
 ```php
+<?php
 public function getResourceId()
 {
     // Typically return the pluralized version of your record type.
@@ -88,6 +90,7 @@ You can extend the representations of existing resources by using the `api_exten
 ```php
 <?php
 protected $_filters = array('api_extend_items');
+
 public function filterApiExtendItems($extend, $args)
 {
     $item = $args['record'];
