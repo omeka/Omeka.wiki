@@ -1,5 +1,6 @@
 > This documentation is a work in progress and subject to change.
 
+* [API for Beginners](https://github.com/omeka/Omeka/wiki/API-for-Beginners)
 * [Configuration](https://github.com/omeka/Omeka/wiki/API-:-Configuration)
 * [Extending the API](https://github.com/omeka/Omeka/wiki/API-:-Extending-the-API)
 * [Requests](https://github.com/omeka/Omeka/wiki/API-:-Requests)
