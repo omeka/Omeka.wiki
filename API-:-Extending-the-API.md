@@ -65,14 +65,13 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
 ```
 
 `Omeka_Record_Api_AbstractRecordAdapter` provides a few convenience methods that make representation and record building easier:
-* `getResourceUrl($uri)`: Get the absolute URL to the passed resource. The convention is to provide an absolute URL to all resources in your representations, identified by the "url" key. This follows a hypermedia approach to API design, offering the client an easy way to consume and locate available resources.
-* `getDate($date)`: Format a date string as an ISO 8601 date, UTC timezone. The convention is to convert all dates to this format.
+
+* `getResourceUrl($uri)`: Get the absolute URL to the passed resource. The convention is to provide an absolute URL to all resources in your representations, identified by the "url" key. This follows a hypermedia approach to API design, offering the client an easy way to consume and locate available resources. Note that this is a static method, which means you can use it in your plugin class when extending an existing resource (see "Extending Existing Resources" below).
+* `getDate($date)`: Format a date string as an ISO 8601 date, UTC timezone. The convention is to convert all dates to this format. Note that this is a static method.
 * `getElementTextRepresentations($record)`: Get representations of element texts belonging to a record. The record must initialize the ElementText mixin.
 * `setElementTextData($record, $data)`: Set element text data to a record. The record must initialize the ElementText mixin.
 
-Note that `getResourceUrl()` is a static method, which means you can use it in your plugin class when extending an existing resource (see "Extending Existing Resources" below).
-
-By implementing `Zend_Acl_Resource_Interface`, you record class must include the following method:
+By implementing `Zend_Acl_Resource_Interface`, you record class must include the `getResourceId()` method. This identifies your record as relating to a unique ACL resource ID, which is used during permission checks, often automatically.
 
 ```php
 public function getResourceId()
@@ -81,8 +80,6 @@ public function getResourceId()
     return 'YourResources';
 }
 ```
-
-This identifies your record as relating to a unique ACL resource, which is used during permission checks, often automatically.
 
 ## Extending Existing Resources
 
