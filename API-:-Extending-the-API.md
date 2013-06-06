@@ -1,9 +1,12 @@
 * [API Index](https://github.com/omeka/Omeka/wiki/API)
 
 ## Registering Your Resource
-You can extend the API to include custom resources. Most resources are correlated to Omeka records, but you may include non-record resources as well. In your plugin, register your resource using the `api_resources` filter, following this format:
+
+You can extend the API to include custom resources. Most resources are correlated to Omeka records, but you may include non-record resources as well. In your plugin class, register your resource using the `api_resources` filter, following this format:
+
 ```php
 <?php
+protected $_filters = array('api_resources');
 public function filterApiResources($apiResources)
 {
     // For the resource URI: /api/your_resources/[:id]
@@ -28,9 +31,11 @@ public function filterApiResources($apiResources)
     return $apiResources;
 }
 ```
+
 If not given, `module` and `controller` fall back to their defaults, "default" and "api". Resources using the default controller MUST include a `record_type`. Remove `actions` that are not wanted or not implemented. For index actions, all GET parameters must be registered with the `index_params` whitelist.
 
 ## Using the Default Controller
+
 If your resource corresponds to an Omeka record, we highly recommend that you use the default controller. Doing so will ensure consistent behavior across resources. These records must extend `Omeka_Record_AbstractRecord`, implement `Zend_Acl_Resource_Interface`, and have a corresponding API adapter called `Api_{YourRecordType}` that must extend `Omeka_Record_Api_AbstractRecordAdapter` and be saved to your plugin's models directory in a subdirectory named Api. This adapter is responsible for building representations of, and setting properties to, your record.
 
 For example, an API adapter for `YourRecordType` saved to YourPlugin/models/Api/YourRecordType.php:
@@ -57,18 +62,35 @@ class Api_YourRecordType extends Omeka_Record_Api_AbstractRecordAdapter
         // Set properties directly to an existing record.
     }
 }
-
 ```
+
 `Omeka_Record_Api_AbstractRecordAdapter` provides a few convenience methods that make representation and record building easier:
 * `getResourceUrl($uri)`: Get the absolute URL to the passed resource. The convention is to provide an absolute URL to all resources in your representations, identified by the "url" key. This follows a hypermedia approach to API design, offering the client an easy way to consume and locate available resources.
 * `getDate($date)`: Format a date string as an ISO 8601 date, UTC timezone. The convention is to convert all dates to this format.
 * `getElementTextRepresentations($record)`: Get representations of element texts belonging to a record. The record must initialize the ElementText mixin.
 * `setElementTextData($record, $data)`: Set element text data to a record. The record must initialize the ElementText mixin.
 
+Note that `getResourceUrl()` is a static method, which means you can use it in your plugin class when extending an existing resource (see "Extending Existing Resources" below).
+
+By implementing `Zend_Acl_Resource_Interface`, you record class must include the following method:
+
+```php
+public function getResourceId()
+{
+    // Typically return the pluralized version of your record type.
+    return 'YourResources';
+}
+```
+
+This identifies your record as relating to a unique ACL resource, which is used during permission checks, often automatically.
+
 ## Extending Existing Resources
+
 You can extend the representations of existing resources by using the `api_extend_*` filter, where * is the resource you want to extend.
+
 ```php
 <?php
+protected $_filters = array('api_extend_items');
 public function filterApiExtendItems($extend, $args)
 {
     $item = $args['record'];
@@ -77,15 +99,19 @@ public function filterApiExtendItems($extend, $args)
     $resourceId = $this->_db->getTable('YourResource')->findByItemId($item->id);
     $extend['your_resources'] = array(
         'id' => 1,
-        'url' => 'your_resources/' . $resourceId->id,
+        'url' => Omeka_Record_Api_AbstractRecordAdapter::getResourceUrl("/your_resources/{$resourceId->id}"),
     );
     
     // Or, for multiple resources:
     $extend['your_resources'] = array(
         'count' => 10,
-        'url' => 'your_resources?item=' . $item->id,
+        'url' => Omeka_Record_Api_AbstractRecordAdapter::getResourceUrl("/your_resources?item={$item->id}"),
     );
     
     return $extend;
 }
 ```
+
+Note that the API enforces a pattern when extending a resource:
+* `id` and `url` for a one-to-one relationship
+* `count` and `url` for a one-to-many relationship
