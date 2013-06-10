@@ -83,10 +83,11 @@ public function getResourceId()
 }
 ```
 
-You may find this resource ID already defined in the plugin's `define_acl` filter. If not you'll need to add it yourself:
+You may find this resource ID already defined in the plugin's `define_acl` hook. If not you'll need to add it yourself:
 
 ```php
-public function filterDefineAcl($args)
+<?php
+public function hookDefineAcl($args)
 {
     $acl = $args['acl'];
     $acl->addResource('YourPlugin_YourRecords');
