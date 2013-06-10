@@ -78,8 +78,18 @@ By implementing `Zend_Acl_Resource_Interface`, you record class must include the
 <?php
 public function getResourceId()
 {
-    // Typically return the pluralized version of your record type.
-    return 'YourResources';
+    // This is typically the name of the plugin, an underscore, and the pluralized record type.
+    return 'YourPlugin_YourRecords';
+}
+```
+
+You may find this resource ID already defined in the plugin's `define_acl` filter. If not you'll need to add it yourself:
+
+```php
+public function filterDefineAcl($args)
+{
+    $acl = $args['acl'];
+    $acl->addResource('YourPlugin_YourRecords');
 }
 ```
 
