@@ -8,11 +8,20 @@ You can see which resources are available by appending `/resources?pretty_print`
 
 <pre>http://yourdomain.com/api/resources?pretty_print</pre>
 
-Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. `?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON.
+Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. (`?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON.) Your Omeka website comes with the following resources:
 
-In this response you'll notice that all resources have actions, including "get", "index", "post", "put", and "delete". These actions, while not important to a beginner, correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) GET, POST, PUT, and DELETE ("get" and "index" both correspond to the GET method). These methods are central to REST, and you should know what they do:
+* `/collections`
+* `/items`
+* `/files`
+* `/item_types`
+* `/elements`
+* `/element_sets`
+* `/tags`
+* `/users`
 
-* `GET` gets representations of a resource;
+In this response you'll notice that all resources have at least one *action*. These actions, while not important to a beginner, correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) `GET`, `POST`, `PUT`, and `DELETE`. These methods are central to REST, and you should know what they do:
+
+* `GET` gets one or more representations of a resource;
 * `POST` creates a new resource and returns the representation of the newly created resource;
 * `PUT` modifies an existing resource and returns the representation of the newly modified resource;
 * `DELETE` deletes an existing resource.
