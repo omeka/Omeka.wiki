@@ -8,4 +8,4 @@ You can see which resources are available by appending `/resources?pretty_print`
 
 <pre>http://yourdomain.com/api/resources?pretty_print</pre>
 
-
+Here you are getting the `/resources` resource, and telling the API to return a nicely formatted [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the resources that are available and other information about them.
