@@ -17,9 +17,7 @@ In this response you'll notice that all resources have at least one *action*. Th
 * `PUT` modifies an existing resource and returns the representation of the newly modified resource;
 * `DELETE` deletes an existing resource.
 
-A *representation*, in this case, is a JSON object that represents an Omeka resource.
-
-Every Omeka installation comes with the following resources:
+A *representation*, in this case, is a JSON object that represents an Omeka *resource*. Every Omeka installation comes with the following resources:
 
 * `/collections`
 * `/items`
