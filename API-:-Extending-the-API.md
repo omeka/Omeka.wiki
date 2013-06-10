@@ -94,6 +94,21 @@ public function hookDefineAcl($args)
 }
 ```
 
+One last thing you may need to do is filter the select object in the record's table class, by overriding Omeka_Db_Table::getSelect():
+
+```php
+<?php
+public function getSelect()
+{
+    $select = parent::getSelect();
+    $permissions = new Omeka_Db_Select_PublicPermissions('YourPlugin_YourRecords');
+    // Where "your_records" is the table alias, "owner_column" is the user column to check against, 
+    // and "public_column" is the permissions column to check against.
+    $permissions->apply($select, 'your_records', 'owner_column', 'public_column');
+    return $select;
+}
+```
+
 ## Extending Existing Resources
 
 You can extend the representations of existing resources by using the `api_extend_*` filter, where * is the resource you want to extend.
