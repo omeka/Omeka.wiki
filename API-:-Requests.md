@@ -1,4 +1,4 @@
-## URL
+## Endpoint URL
 ```
 yourdomain.com/api/
 ```
@@ -38,4 +38,16 @@ A response of a resource using the default controller will include a non-standar
 Create a new resource:
 ```
 POST /:resources
+```
+
+### PUT a resource
+Update an existing resource:
+```
+PUT /:resource/:id
+```
+
+### DELETE a resource
+Delete a resource
+```
+DELETE /:resource/:id
 ```
