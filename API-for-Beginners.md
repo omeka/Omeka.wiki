@@ -8,4 +8,4 @@ You can see which resources are available by appending `/resources?pretty_print`
 
 <pre>http://yourdomain.com/api/resources?pretty_print</pre>
 
-Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the resources that are available and other information about them. `?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON.
+Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. `?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON. In this response you'll notice that all resources have *actions*, including "get", "index", "post", "put", and "delete". These actions correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) GET, POST, PUT, and DELETE ("get" and "index" both correspond to the GET method).
