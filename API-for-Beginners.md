@@ -10,14 +10,14 @@ You can see which resources are available by appending `/resources?pretty_print`
 
 Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. `?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON.
 
-In this response you'll notice that all resources have at least one *action*. These actions, while not important to a beginner, correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) `GET`, `POST`, `PUT`, and `DELETE`. These methods are central to HTTP and REST, and you should know what they do:
+In this response you'll notice that all resources have at least one *action*. These actions, while not important to a beginner, correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods). These methods are central to REST, and you should know what they do:
 
 * `GET` gets one or more representations of a resource;
 * `POST` creates a new resource and returns the representation of the newly created resource;
 * `PUT` modifies an existing resource and returns the representation of the newly modified resource;
 * `DELETE` deletes an existing resource.
 
-A *representation*, in this case, is a JSON object that represents an Omeka *resource*. Every Omeka installation comes with the following resources:
+A *representation*, in this case, is a JSON object that represents an Omeka *resource*. Every Omeka installation comes with the following resources, most of which should already be familiar to you:
 
 * `/collections`
 * `/items`
