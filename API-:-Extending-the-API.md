@@ -94,7 +94,7 @@ public function hookDefineAcl($args)
 }
 ```
 
-One last thing you may need to do is filter the select object in the record's table class, by overriding Omeka_Db_Table::getSelect():
+One last thing you may need to do is filter the select object in the record's table class by overriding `Omeka_Db_Table::getSelect()`:
 
 ```php
 <?php
