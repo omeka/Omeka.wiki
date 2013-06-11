@@ -24,9 +24,19 @@ A *representation*, in this case, is a JSON object that represents an Omeka *res
 * `/collections`
 * `/items`
 * `/files`
-* `/item types`
+* `/item_types`
 * `/elements`
 * `/element_sets`
 * `/tags`
 
 One of the powerful features of the Omeka API is that plugins can add more resources if they wish. If they do, you'll see them on the `/resources` representation.
+
+Let's take a look at the `/items` resource by making a `GET` request to the following URL using your Web browser:
+
+<pre>http://yourdomain.com/api/items</pre>
+
+Assuming you've already added items to Omeka, you'll see a JSON array of item representations, each with an "id", which is the item ID, and "url", which is the direct URL to that item. Copy that URL to your Web browser and make a `GET` request (you'll first need to remove backslashes from the URL):
+
+<pre>http://yourdomain.com/api/items/:id</pre>
+
+Where ":id" is the item ID. You'll see the same JSON representation of the item.
