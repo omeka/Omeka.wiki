@@ -17,7 +17,7 @@ In this response you'll notice that all resources have at least one *action*. Th
 * `PUT` modifies an existing resource and returns the representation of the newly modified resource;
 * `DELETE` deletes an existing resource.
 
-Until you start building your own API client, you won't need to make `POST`, `PUT`, or `DELETE` requests, but `GET` is well suited for beginners because you can run them directly from your Web browser, as you did above with `/resources`.
+Until you start building your own API client, you won't need to make `POST`, `PUT`, or `DELETE` requests, but `GET` is well suited for beginners because you can run them directly from your Web browser, as you probably did above with `/resources`.
 
 A *representation*, in this case, is a JSON object that represents an Omeka resource. Every Omeka installation comes with the following resources, most of which should already be familiar to you as an Omeka user:
 
