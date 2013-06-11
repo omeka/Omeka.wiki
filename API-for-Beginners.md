@@ -1,6 +1,6 @@
 Put simply, an [API](http://en.wikipedia.org/wiki/Api) is a formal line of communication between two programs.  A [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) API is one that utilizes [inherent features of the Web](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) to enable communication between a client and a server. It's important to note that APIs aren't designed to be exposed to you, the end user, except through intermediary programs. Remember this when you're experimenting directly with the API; otherwise you may get frustrated.
 
-Omeka's REST API provides an endpoint against which you can query, create, update, and delete Omeka resources. Your Omeka endpoint is the URL to your Omeka website followed by `/api`, like this:
+Omeka's REST API provides an *endpoint* against which you can query, create, update, and delete Omeka *resources*. Your Omeka endpoint is the URL to your Omeka website followed by `/api`, like this:
 
 <pre>http://yourdomain.com/api</pre>
 
@@ -10,7 +10,7 @@ You can see which resources are available by appending `/resources?pretty_print`
 
 Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. `?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON.
 
-In this response you'll notice that all resources have at least one *action*. These actions, while not important to a beginner, correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) `GET`, `POST`, `PUT`, and `DELETE`. These methods are central to REST, and you should know what they do:
+In this response you'll notice that all resources have at least one *action*. These actions, while not important to a beginner, correspond to the [HTTP request methods](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods) `GET`, `POST`, `PUT`, and `DELETE`. These methods are central to HTTP and REST, and you should know what they do:
 
 * `GET` gets one or more representations of a resource;
 * `POST` creates a new resource and returns the representation of the newly created resource;
