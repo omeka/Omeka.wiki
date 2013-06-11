@@ -35,7 +35,7 @@ Let's take a look at the `/items` resource by making a `GET` request to the foll
 
 <pre>http://yourdomain.com/api/items</pre>
 
-Assuming you've already added items to Omeka, you'll see a JSON array of item representations, each with an "id", which is the item ID, and "url", which is the direct URL to that item. Copy that URL to your Web browser and make a `GET` request (you'll first need to remove backslashes from the URL):
+Assuming you've already added items to Omeka, you'll see a JSON array of item representations, each with an "id" (the item ID) and a "url" (the direct URL to that item). Copy that URL to your Web browser and make a `GET` request (you'll first need to remove backslashes from the URL, which are a necessary part of JSON formatting):
 
 <pre>http://yourdomain.com/api/items/:id</pre>
 
