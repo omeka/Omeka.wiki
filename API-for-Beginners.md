@@ -29,4 +29,4 @@ A *representation*, in this case, is a JSON object that represents an Omeka *res
 * `/element_sets`
 * `/tags`
 
-One of the powerful features of the Omeka API is that plugins can add more resources.
+One of the powerful features of the Omeka API is that plugins can add more resources if they wish. If they do, you'll see them on the `/resources` representation.
