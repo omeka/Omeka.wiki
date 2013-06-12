@@ -52,3 +52,5 @@ Assuming there are already items added to Omeka, you'll see a JSON array of item
 <pre>http://yourdomain.com/api/items/:id</pre>
 
 Where `:id` is the item ID. You'll see the same JSON representation of the item, but by itself. This URL is the item's *canonical* URL, that is, it is an unambiguous and permanent link that represents the item itself.
+
+So far you've only been using the `GET` method to get representations of resources. To experiment with `POST`, `PUT`, and `DELETE` you'll need to use a program that is capable of sending those requests. All modern browsers have plugins that do this in a user-friendly way. Once you are comfortable with modifying the Omeka database, start reading the [API documentation](https://github.com/omeka/Omeka/wiki/API) and start making requests!
