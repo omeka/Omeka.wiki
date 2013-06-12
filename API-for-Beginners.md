@@ -12,7 +12,7 @@ You can see which resources are available by appending `/resources?pretty_print`
 
 <pre>http://yourdomain.com/api/resources?pretty_print</pre>
 
-Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. (`?pretty_print` is not necessary, but it is helpful to get back nicely formatted JSON.)
+Here you are getting the `/resources` resource as a [JSON](http://en.wikipedia.org/wiki/JSON) object containing all the available resources and other information about them. (`?pretty_print` is helpful to get back nicely formatted JSON, but is not necessary.)
 
 ### HTTP Request Methods
 
