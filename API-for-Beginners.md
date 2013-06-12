@@ -58,4 +58,4 @@ So far you've only been using the `GET` method to get representations of resourc
 * [Google Chrome](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en)
 * [Mozilla Firefox](https://addons.mozilla.org/en-us/firefox/addon/restclient/)
 
-Once you're comfortable adding, modifying, and deleting Omeka resources, read the [API documentation](https://github.com/omeka/Omeka/wiki/API) and start making requests!
+If you're comfortable adding, modifying, and deleting Omeka resources, read the [API documentation](https://github.com/omeka/Omeka/wiki/API) and start making requests!
