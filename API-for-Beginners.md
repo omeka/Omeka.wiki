@@ -25,7 +25,7 @@ In the above response you'll notice that all resources have at least one *action
 
 Until you start building your own API client, you won't need to make `POST`, `PUT`, or `DELETE` requests, but `GET` is well suited for beginners because you can run them directly from your Web browser, as you probably did above with `/resources`.
 
-### Omeka's Resources
+### Omeka's Resources and Representations
 
 A *representation*, in this case, is a JSON object that represents an Omeka resource. In other words, you are not getting a resource itself, but rather a representation of it. This is very much like viewing an item on a Omeka website: the item show page is not the item itself, but a representation of the item.
 
