@@ -19,7 +19,7 @@ Link: <http://yourdomain.com/api/items?page=1&per_page=50>; rel="first",
 
 ## Generic Requests
 
-`POST` and `PUT` requests are designed to take a JSON payload that is essentially identical to a `GET` response to the same resource. This makes it possible to, for example, `GET` and item, then modify the representation directly and `PUT` it back to Omeka.
+`POST` and `PUT` requests are designed to take a JSON payload that is essentially identical to a `GET` response to the same resource. This makes it possible to, for example, `GET` an item, then modify the representation directly and `POST` or `PUT` it back to Omeka.
 
 ### GET a resource
 Return data about the specified resource (most often a specific record):
