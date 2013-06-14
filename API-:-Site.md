@@ -13,7 +13,7 @@ GET /site
   "omeka_version":"2.1",
   "title":"My Omeka Site",
   "description":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-  "author":"Sharon Leon",
+  "author":"Center for History and New Media",
   "copyright":"Creative Commons Attribution-ShareAlike 3.0 License"
 }
 ```
