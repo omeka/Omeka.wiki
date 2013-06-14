@@ -1,6 +1,6 @@
 ### What's a REST API?
 
-Put simply, an [API](http://en.wikipedia.org/wiki/Api) ( **A**pplication **P**rogramming **I**nterface) is a formal line of communication between two programs.  A [REST ( **RE**presentational **S**tate **T**ransfer) ](http://en.wikipedia.org/wiki/Representational_state_transfer) API is one that utilizes [inherent features of the Web](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) to enable communication between a client and a server. It's important to note that APIs aren't designed to be exposed to you, the end user, except through intermediary programs. Remember this when you're experimenting directly with the API; otherwise you may get frustrated.
+Put simply, an [API](http://en.wikipedia.org/wiki/Api) (Application Programming Interface) is a formal line of communication between two programs.  A [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) (REpresentational State Transfer) API is one that utilizes [inherent features of the Web](http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) to enable communication between a client and a server. It's important to note that APIs aren't designed to be exposed to you, the end user, except through intermediary programs. Remember this when you're experimenting directly with the API; otherwise you may get frustrated.
 
 ### Omeka's REST API
 
