@@ -44,16 +44,7 @@ GET /files/:id
 
 The `metadata` object contains data extracted by the [getId3 library](http://getid3.sourceforge.net/), and so its structure and content will vary widely based on the file type, what data the library is able to extract, and what data is embedded in the file.
 
-Possible properties within `metadata` (if it is not empty) are:
-* mime_type
-* video
-* audio
-* comments
-* comments_html
-* iptc
-* jpg
-
-`mime_type` within `metadata` is a string, and can differ from the `mime_type` property in the top level of the response. All other properties will be objects.
+Possible properties within `metadata` (if it is not empty) are: mime_type, video, audio, comments, comments_html, iptc, jpg. `mime_type` within `metadata` is a string, and can differ from the `mime_type` property in the top level of the response. All other properties will be objects.
 
 ## GET files
 Return data about files.
@@ -76,16 +67,22 @@ GET /files
 An array of JSON file representations (see above).
 
 ## POST files
-Create a new file.
+Create a new file. Only one file may be uploaded at a time.
 
 ### Request
 ```
 POST /files
 ```
 
-Requests must use the `multipart/form-data` content type. The content disposition name for the file must be `file`. The content disposition name for the JSON data must be `data`. Only one file may be uploaded at a time.
+Requests must use the [`multipart/form-data`](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.2) content type. The content disposition name for the file must be `file`. The content disposition name for the JSON data must be `data`. We highly recommend that you use a HTTP client that is capable of encoding form-data requests for you, but the typical request should look something like this:
 
-```json
+```
+POST /api/files HTTP/1.1
+Content-Type: multipart/form-data; boundary=E19zNvXGzXaLvS5C
+
+----E19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="data"
+
 {
   "order": 2,
   "item": {
@@ -99,6 +96,12 @@ Requests must use the `multipart/form-data` content type. The content dispositio
     }
   ]
 }
+----E19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="example.pdf"
+Content-Type: application/pdf
+
+...contents of example.pdf...
+----E19zNvXGzXaLvS5C
 ```
 
 ### Response
