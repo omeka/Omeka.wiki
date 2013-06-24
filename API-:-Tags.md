@@ -1,4 +1,4 @@
-## GET item
+## GET tag
 Return data about the specified tag.
 
 ### Request
@@ -15,7 +15,7 @@ GET /tag
 }
 ```
 
-## GET items
+## GET tags
 Return data about tags.
 
 ### Request
