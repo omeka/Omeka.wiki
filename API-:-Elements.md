@@ -91,3 +91,9 @@ DELETE /elements/:id
 
 ### Response
 An `204 No Content` response.
+
+## Errors
+In addition to the general errors, requests to the elements resources my return the following errors:
+
+* `400 Bad Request`
+  * Invalid record. Only elements belonging to the "Item Type Metadata" element set may be deleted.
