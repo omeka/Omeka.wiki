@@ -148,10 +148,10 @@ An `204 No Content` response.
 
 ## Errors
 
-* 400
+* `400 Bad Request`
   * Invalid request. Request body must be a JSON object.
   * Invalid request. Exactly one file must be uploaded per request.
   * Invalid request. Missing JSON data.
   * Invalid item. File must belong to an existing item.
-* 500
+* `500 Internal Server Error`
   * Invalid request. The default job dispatcher must be synchronous.
