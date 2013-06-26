@@ -59,16 +59,17 @@ DELETE /:resource/:id
 ### Router Errors
 All requests may return the following errors:
 
+* 400
+  * Invalid GET request parameter: "[parameter]"
 * 403
   * Invalid key.
   * API is disabled
 * 404
   * The "[resource]" resource is unavailable.
-  * POST requests must not include an ID.
-  * PUT and DELETE requests must include an ID.
-  * Invalid GET request parameter: "[parameter]"
 * 405
   * This resource does not implement the "[action]" action.
+  * POST requests must not include an ID.
+  * PUT and DELETE requests must include an ID.
 * 500
   * Resources using the default controller must register a record type.
 
