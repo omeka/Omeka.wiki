@@ -145,3 +145,13 @@ DELETE /files/:id
 
 ### Response
 An `204 No Content` response.
+
+## Errors
+
+* 400
+  * Invalid request. Request body must be a JSON object.
+  * Invalid request. Exactly one file must be uploaded per request.
+  * Invalid request. Missing JSON data.
+  * Invalid item. File must belong to an existing item.
+* 500
+  * Invalid request. The default job dispatcher must be synchronous.
