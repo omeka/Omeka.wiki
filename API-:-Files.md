@@ -144,9 +144,10 @@ DELETE /files/:id
 ```
 
 ### Response
-An `204 No Content` response.
+A `204 No Content` response.
 
 ## Errors
+In addition to the general errors, requests to the files resource may return the following errors:
 
 * `400 Bad Request`
   * Invalid request. Request body must be a JSON object.
