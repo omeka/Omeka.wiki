@@ -53,3 +53,43 @@ Delete a resource
 ```
 DELETE /:resource/:id
 ```
+
+## Errors
+
+### Router Errors
+All requests may return the following errors:
+
+* 403
+  * Invalid key.
+  * API is disabled
+* 404
+  * The "[resource]" resource is unavailable.
+  * POST requests must not include an ID.
+  * PUT and DELETE requests must include an ID.
+  * This resource does not implement the "[action]" action.
+  * Invalid GET request parameter: "[parameter]"
+* 500
+  * Resources using the default controller must register a record type.
+
+### Default Controller Errors
+Requests to the default controller may return the following errors:
+
+* 400
+  * Invalid request. Request body must be a JSON object.
+  * Error when saving record.
+* 403
+  * Permission denied.
+* 404
+  * Invalid record. Record not found.
+  * Invalid record. Record type "[record_type]" not found.
+  * Invalid record adapter. Record adapter "[record_adapter_class]" not found.
+* 500
+  * Invalid record adapter. Record adapter "[record_adapter_class]" is invalid
+  * Invalid record. Record "[record_type]" must define an ACL resource.
+
+### Record Errors
+Requests that invoke the abstract record adapter may return the following errors:
+
+* 500
+  * The "[record_type]" API record adapter does not implement setPostData
+  * The "[record_type]" API record adapter does not implement setPutData
