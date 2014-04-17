@@ -13,7 +13,7 @@ Keep this page up-to-date whenever you update or add a library to Omeka.
 =================== ===============
 **PHP**
 -----------------------------------
-`Zend Framework`_   1.12.3        
+`Zend Framework`_   1.12.6        
 getID3_             1.9.7        
 pheanstalk_         2.1.0  
 HTMLPurifier_       4.6.0       
