@@ -9,9 +9,6 @@ Keep this page up-to-date whenever you update or add a library to Omeka.
 2.3
 ===
 
-2.2
-=======
-
 =================== ===============
 **PHP**
 -----------------------------------
