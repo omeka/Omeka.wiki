@@ -12,6 +12,24 @@ Keep this page up-to-date whenever you update or add a library to Omeka.
 =================== ===============
 **PHP**
 -----------------------------------
+`Zend Framework`_   1.12.17        
+getID3_             1.9.11        
+pheanstalk_         2.1.0  
+HTMLPurifier_       4.7.0       
+------------------- ---------------
+**Javascript**
+-----------------------------------
+jQuery_             1.12.0           
+`jQuery UI`_        1.11.4         
+TinyMCE_            3.5.11-jQuery
+=================== ===============
+
+2.3
+===
+
+=================== ===============
+**PHP**
+-----------------------------------
 `Zend Framework`_   1.12.11        
 getID3_             1.9.7        
 pheanstalk_         2.1.0  
